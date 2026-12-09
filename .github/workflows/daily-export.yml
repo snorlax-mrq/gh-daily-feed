@@ -1,19 +1,25 @@
-# GitHub Actions 每日匯出（選用）
+# GitHub Actions 每日匯出
 #
-# 放在一個「自己的新 repo」裡（不要 fork 要監控的專案——fork 預設不跑 workflow）：
-#   <your>/gh-daily-feed/.github/workflows/daily-export.yml
-#   <your>/gh-daily-feed/scripts/gh-actions/export.mjs
+# 這支只做一件事：確保「台北昨天」以前、近 LOOKBACK_DAYS 天的每一天都有快照。
 #
-# 它在做什麼：
-#   1. 每天 16:10 UTC（= 00:10 台北，跨日後 10 分鐘）用 repo 自帶的 GITHUB_TOKEN
-#      （GraphQL 1,000 點/hr/repo）分頁抓 vLLM 與 hermes-agent「剛結束的那個台北日」。
-#   2. 寫成 out/<owner>__<repo>/<YYYY-MM-DD>.json（含 coverage，truncated 必為 false）。
-#   3. commit 到 `daily-feed` 分支 → 免費的每日快照。
+# 為什麼不是「抓昨天」就好（2026-12-09 的檢討）
+# ─────────────────────────────────────────────
+# GitHub 的 schedule 觸發在尖峰會延遲數小時，負載更高時會整批丟棄
+# （官方文件：The schedule event can be delayed ... some queued jobs may be dropped）。
+# 實測延遲從 11 月初的 <1 小時，惡化到 12 月的 7～22 小時；2026-12-02 16:10 UTC 那個槽
+# 完全沒有觸發（當天 16:26 有 Actions 事故），而舊版用「執行當下的台北昨天」當基準，
+# 延遲跨日就會算成隔天 → 12-02 永久缺檔，下游還以為那天沒資料。
 #
-# 為什麼排在跨日後：抓「昨天整天」，資料一定是完整的；任何時間手動跑也一樣安全。
+# 現在的做法
+# ──────────
+#   1. 先讀 daily-feed 分支的既有檔名，算出「近 N 天還缺哪幾天」
+#   2. 只補缺的日期；一天都不缺 → 不發任何 GraphQL、不 commit（整支約 15 秒跑完）
+#   3. 一天排三個槽位互為備援（延遲是隨機的，任一個跑到就補齊）
+#   4. 手動觸發可指定日期／往回天數，或 force 重抓覆寫
 #
-# MyAgent 端之後只要抓（不帶 token、不佔額度）：
-#   https://raw.githubusercontent.com/<you>/gh-daily-feed/daily-feed/out/vllm-project__vllm/2026-11-02.json
+# 產出：out/<owner>__<repo>/<YYYY-MM-DD>.json（含 coverage，truncated 必為 false）
+#       commit 到 `daily-feed` 分支 → MyAgent 端用 raw.githubusercontent.com 抓，
+#       不需要 token、不佔個人 API 額度。
 #
 # 完整步驟與注意事項：https://github.com/<you>/gh-daily-feed#readme
 
@@ -21,7 +27,11 @@ name: daily-export
 
 on:
   schedule:
-    - cron: "10 16 * * *"   # 16:10 UTC = 00:10 Asia/Taipei（匯出剛結束的台北日）
+    # 15/18/21 UTC＝台北 23:17／02:17／05:17。避開整點（GitHub 自己建議），
+    # 21:17 那槽是為了在 08:30／09:30（台北）的下游 digest 前把昨天的檔案補齊。
+    - cron: "17 15 * * *"
+    - cron: "17 18 * * *"
+    - cron: "17 21 * * *"
   # 改了抓取程式或這支 workflow 就自動跑一次＝自我測試（不必等隔天排程）
   push:
     branches: [main]
@@ -31,12 +41,17 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: "要匯出的日期（YYYY-MM-DD）。留空＝台北時區昨天"
+        description: "指定基準日（YYYY-MM-DD）。留空＝自動補近 N 天缺漏"
         required: false
       days:
-        description: "往回補幾天（留空＝1）"
+        description: "往回幾天（留空＝1；自動模式固定用 LOOKBACK_DAYS）"
         required: false
-        default: "1"
+      force:
+        description: "true＝連已存在的日期也重抓覆寫（自動模式＝重抓近 N 天）"
+        required: false
+        default: "false"
+        type: choice
+        options: ["false", "true"]
 
 permissions:
   contents: write
@@ -52,6 +67,8 @@ jobs:
       TARGET_REPOS: "vllm-project/vllm NousResearch/hermes-agent"
       EXPORT_DATE: ${{ inputs.date }}
       EXPORT_DAYS: ${{ inputs.days }}
+      FORCE: ${{ inputs.force || 'false' }}
+      LOOKBACK_DAYS: "7"
     steps:
       - uses: actions/checkout@v4
 
@@ -59,26 +76,59 @@ jobs:
         with:
           node-version: "20"
 
-      - name: 匯出（每頁 100、cursor 分頁、updatedAt/createdAt 早停）
+      - name: 算出要補的日期（近 N 天，截止台北昨天）
+        id: todo
+        run: |
+          set -euo pipefail
+          lookback="${LOOKBACK_DAYS:-7}"
+          [[ "$lookback" =~ ^[0-9]+$ ]] || { echo "LOOKBACK_DAYS 必須是整數：$lookback"; exit 1; }
+          : > /tmp/todo.txt
+
+          if [[ -n "${EXPORT_DATE}" ]]; then
+            days="${EXPORT_DAYS:-1}"
+            [[ "$days" =~ ^[0-9]+$ ]] || { echo "days 必須是整數：$days"; exit 1; }
+            echo "手動模式：基準 $EXPORT_DATE，往回 $days 天"
+            for repo in $TARGET_REPOS; do
+              for i in $(seq 0 $((days - 1))); do
+                echo "$repo $(TZ=Asia/Taipei date -d "$EXPORT_DATE -$i days" +%F)" >> /tmp/todo.txt
+              done
+            done
+          else
+            # 只抓 daily-feed 這一支的 tip，讀樹的檔名就夠（不必整支 clone）
+            git fetch --depth=1 origin daily-feed >/dev/null 2>&1 || true
+            for repo in $TARGET_REPOS; do
+              key="${repo/\//__}"
+              have="$(git ls-tree --name-only origin/daily-feed "out/$key/" 2>/dev/null \
+                        | sed 's#.*/##; s#\.json$##' | sort || true)"
+              for i in $(seq 0 $((lookback - 1))); do
+                d="$(TZ=Asia/Taipei date -d "yesterday -$i days" +%F)"
+                if [[ "${FORCE}" == "true" ]] || ! grep -qx "$d" <<<"$have"; then
+                  echo "$repo $d" >> /tmp/todo.txt
+                fi
+              done
+            done
+          fi
+
+          n=$(wc -l < /tmp/todo.txt)
+          echo "待匯出：$n 筆（近 $lookback 天，截止台北昨天）"
+          sed 's/^/  /' /tmp/todo.txt
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+
+      - name: 匯出缺漏日期（每頁 100、cursor 分頁、updatedAt/createdAt 早停）
+        if: steps.todo.outputs.count != '0'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # 選用：若讀別的公開 repo 被權限擋住，在 repo secrets 設 GH_PAT（fine-grained，public repo read）
           GH_PAT: ${{ secrets.GH_PAT }}
         run: |
           set -euo pipefail
-          days="${EXPORT_DAYS:-1}"
-          [[ "$days" =~ ^[0-9]+$ ]] || { echo "days 必須是整數：$days"; exit 1; }
-          # 未指定日期時抓「台北昨天」——一定是完整的一天，任何時間手動跑都安全
-          base="${EXPORT_DATE:-$(TZ=Asia/Taipei date -d yesterday +%F)}"
-          echo "匯出基準日：$base，往回 $days 天"
-          for repo in $TARGET_REPOS; do
-            for i in $(seq 0 $((days - 1))); do
-              d=$(TZ=Asia/Taipei date -d "$base -$i days" +%F)
-              node scripts/gh-actions/export.mjs "$repo" "$d"
-            done
-          done
+          while read -r repo d; do
+            [[ -z "${repo:-}" ]] && continue
+            node scripts/gh-actions/export.mjs "$repo" "$d"
+          done < /tmp/todo.txt
 
       - name: 檢查完整性（truncated 必須為 false）
+        if: steps.todo.outputs.count != '0'
         run: |
           node -e '
             const fs=require("fs"),path=require("path");
@@ -95,8 +145,10 @@ jobs:
           '
 
       - name: 推到 daily-feed 分支
+        if: steps.todo.outputs.count != '0'
         run: |
           set -euo pipefail
+          if [ ! -d out ]; then echo "沒有新資料，跳過"; exit 0; fi
           git config user.name "daily-export[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -rf /tmp/export-out && cp -r out /tmp/export-out
@@ -112,5 +164,6 @@ jobs:
           fi
           mkdir -p out && cp -r /tmp/export-out/. out/
           git add out README.md
-          git commit -m "export $(TZ=Asia/Taipei date +%F)" || echo "沒有變化，跳過 commit"
+          git commit -m "export $(TZ=Asia/Taipei date +%F)" -m "$(cat /tmp/todo.txt)" \
+            || echo "沒有變化，跳過 commit"
           git push origin daily-feed
