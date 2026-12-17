@@ -1,0 +1,5571 @@
+{
+  "repo": "NousResearch/hermes-agent",
+  "date": "2026-12-17",
+  "window": {
+    "from": "2026-12-16T16:00:00Z",
+    "to": "2026-12-17T16:00:00Z",
+    "tz": "Asia/Taipei"
+  },
+  "coverage": {
+    "merged": {
+      "pages": 2,
+      "stop": "updatedAt 早停",
+      "in_window": 126
+    },
+    "created": {
+      "pages": 5,
+      "stop": "createdAt 早停",
+      "in_window": 430
+    },
+    "issues": {
+      "pages": 1,
+      "stop": "已到最後一頁",
+      "in_window": 15
+    },
+    "truncated": false
+  },
+  "merged_pulls": [
+    {
+      "number": 167519,
+      "title": "fix(agent): shrink inline images and guard session reset on HTTP 413",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/167519",
+      "author": "jquesnelle",
+      "merged_at": "2026-12-16T19:04:39Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/sessions",
+        "area/compression"
+      ]
+    },
+    {
+      "number": 171539,
+      "title": "chore(version): set hermes-agent version to 1.0.6",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171539",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T15:20:31Z",
+      "labels": [
+        "P3"
+      ]
+    },
+    {
+      "number": 171515,
+      "title": "fix(ci): warm install E2E caches only at the workflow revision",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171515",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T15:20:19Z",
+      "labels": [
+        "P3"
+      ]
+    },
+    {
+      "number": 171744,
+      "title": "fix(desktop): keep completed checklists closed on chat switches",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171744",
+      "author": "BearHuddleston",
+      "merged_at": "2026-12-17T14:52:23Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/streaming",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171734,
+      "title": "fix(webapp): keep dark mode through startup and reload",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171734",
+      "author": "BearHuddleston",
+      "merged_at": "2026-12-17T14:10:29Z",
+      "labels": [
+        "type/bug",
+        "tool/browser",
+        "P3",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171081,
+      "title": "fix(execute_code): let external processes run MSIX Git",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171081",
+      "author": "BearHuddleston",
+      "merged_at": "2026-12-17T12:15:06Z",
+      "labels": [
+        "type/bug",
+        "tool/code-exec",
+        "P3",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171646,
+      "title": "fix(desktop): sending an attachment interrupts the running reply in Interrupt mode",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171646",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T11:29:57Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed",
+        "area/streaming",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171658,
+      "title": "fix(gateway): deliver waiting messages and background results in one turn",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171658",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T11:13:20Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 171655,
+      "title": "fix(prompt-suggestions): reopened conversations get suggestions again (follow-up #169338)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171655",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-17T10:55:41Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 169338,
+      "title": "feat: suggest the next prompt as ghost text in the composer",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/169338",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-17T10:03:38Z",
+      "labels": [
+        "type/feature",
+        "area/config",
+        "P3"
+      ]
+    },
+    {
+      "number": 171591,
+      "title": "fix(agent,gateway): never open bounded or compressed history on assistant tool_calls (#121880)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171591",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-17T09:13:32Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/compression"
+      ]
+    },
+    {
+      "number": 171572,
+      "title": "fix(gateway): a refused session create retry names the fields that changed",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171572",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:48:14Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171581,
+      "title": "fix(gateway): keep intentional plugin silence quiet on LOCAL routes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171581",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:46:32Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed",
+        "area/sessions",
+        "area/streaming"
+      ]
+    },
+    {
+      "number": 171578,
+      "title": "fix(desktop): name a folder by the project that declares it, not by a filed chat",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171578",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:45:45Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 171594,
+      "title": "fix(computer-use): on macOS, the next private session stops a cua-driver helper left running by a killed Hermes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171594",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:39:21Z",
+      "labels": [
+        "type/security",
+        "P3",
+        "ci-reviewed",
+        "os/macos"
+      ]
+    },
+    {
+      "number": 171592,
+      "title": "fix(tests): turn-timing and host-terminal close tests stop failing on busy or shared CI runs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171592",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:38:40Z",
+      "labels": [
+        "type/test",
+        "P3",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 171575,
+      "title": "fix(tui_gateway): opening an existing chat no longer fires a plugin reset (salvage #156623)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171575",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:35:49Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171574,
+      "title": "Your own reference notes no longer freeze built-in skill updates",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171574",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:35:03Z",
+      "labels": [
+        "type/bug",
+        "tool/skills",
+        "P2",
+        "ci-reviewed",
+        "area/install-update"
+      ]
+    },
+    {
+      "number": 171571,
+      "title": "fix: Claude subscription chats show their real prompt-cache window and expiry",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171571",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T08:34:13Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 171549,
+      "title": "fix(docker): the image bakes every extra a native bundle does, firecrawl included",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171549",
+      "author": "IAvecilla",
+      "merged_at": "2026-12-17T06:54:26Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/install-update"
+      ]
+    },
+    {
+      "number": 171522,
+      "title": "Bot Chat recognizes the name you chose and starts setup help with one step",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171522",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T06:43:26Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171005,
+      "title": "feat(plugins): let catalog plugins call Nous Portal without holding the subscription token",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171005",
+      "author": "benbarclay",
+      "merged_at": "2026-12-17T06:41:27Z",
+      "labels": [
+        "type/feature",
+        "tool/web",
+        "provider/nous",
+        "area/auth",
+        "P2"
+      ]
+    },
+    {
+      "number": 171010,
+      "title": "fix(dashboard-auth): key dashboard sign-in providers by one stable registry name",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171010",
+      "author": "benbarclay",
+      "merged_at": "2026-12-17T06:37:30Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171009,
+      "title": "feat(dashboard): expose a read-only gate snapshot on loopback /api/status",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171009",
+      "author": "benbarclay",
+      "merged_at": "2026-12-17T06:13:10Z",
+      "labels": [
+        "type/feature",
+        "provider/nous",
+        "area/auth",
+        "P3",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171261,
+      "title": "fix(error-classifier): route 413s by what they cap and catch hosted 400 byte caps",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171261",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-17T06:02:42Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "provider/other"
+      ]
+    },
+    {
+      "number": 171254,
+      "title": "perf(cli): split kanban parser constants and lazy-build single subcommand parser",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171254",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-17T05:59:55Z",
+      "labels": [
+        "type/refactor",
+        "P3"
+      ]
+    },
+    {
+      "number": 171357,
+      "title": "fix(tests): prompt-cache race tests wait for the race point instead of a 5 s wall clock",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171357",
+      "author": "teknium1",
+      "merged_at": "2026-12-17T04:55:18Z",
+      "labels": [
+        "type/test",
+        "P3",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 171500,
+      "title": "feat: read the model and plugin catalogs from hermes-assets first",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171500",
+      "author": "alt-glitch",
+      "merged_at": "2026-12-17T04:51:46Z",
+      "labels": [
+        "type/feature",
+        "tool/web",
+        "tool/skills",
+        "area/config",
+        "P3"
+      ]
+    },
+    {
+      "number": 171483,
+      "title": "fix(gateway): simplify backend migration CLI and reconcile Nous OAuth",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171483",
+      "author": "unsupportedpastels",
+      "merged_at": "2026-12-17T04:46:41Z",
+      "labels": [
+        "provider/nous",
+        "area/auth",
+        "area/config",
+        "P2",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171502,
+      "title": "feat(ci): mirror the docs catalog feeds to R2 and purge CDN77 on main",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171502",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T04:39:36Z",
+      "labels": [
+        "type/feature",
+        "P3"
+      ]
+    },
+    {
+      "number": 171501,
+      "title": "fix(deps): update workspace glob 10 and 13 to 14.0.6 and refresh the Nix hash",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171501",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T04:25:04Z",
+      "labels": [
+        "type/security",
+        "P3",
+        "area/install-update"
+      ]
+    },
+    {
+      "number": 171485,
+      "title": "fix(photon): pin css-what 8.1.0 and require Node 24 for the sidecar",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171485",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T03:40:24Z",
+      "labels": [
+        "type/bug",
+        "P3",
+        "cause/upstream"
+      ]
+    },
+    {
+      "number": 171484,
+      "title": "fix(deps): patch filelock, Next.js and semver across active locks",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171484",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T03:37:21Z",
+      "labels": [
+        "P3"
+      ]
+    },
+    {
+      "number": 171480,
+      "title": "fix(dashboard): confine CSS asset names lexically before resolving (CodeQL #2678)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171480",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T03:37:27Z",
+      "labels": [
+        "type/security",
+        "P3",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171471,
+      "title": "fix(kanban): validate dashboard upload directories against the stored task",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171471",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T03:25:27Z",
+      "labels": [
+        "type/security",
+        "P3"
+      ]
+    },
+    {
+      "number": 171461,
+      "title": "chore(plugin-catalog): bump google to 1.1.1 (4ddf7c2c)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171461",
+      "author": "unsupportedpastels",
+      "merged_at": "2026-12-17T03:16:00Z",
+      "labels": [
+        "area/auth",
+        "P3",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171469,
+      "title": "fix(agent): classify Gemini and Vertex URLs by parsed hostname",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171469",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T03:06:23Z",
+      "labels": [
+        "type/bug",
+        "provider/gemini",
+        "P3"
+      ]
+    },
+    {
+      "number": 171341,
+      "title": "fix(profiles): reject trailing newline in profile ids (CodeQL #2648)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171341",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T02:20:18Z",
+      "labels": [
+        "type/security",
+        "backend/local",
+        "P3",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171425,
+      "title": "fix(dashboard): refuse a dangling symlink write outside the files root (CodeQL #2561)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171425",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T02:10:28Z",
+      "labels": [
+        "type/security",
+        "tool/file",
+        "P3"
+      ]
+    },
+    {
+      "number": 171350,
+      "title": "fix(desktop): preserve backslashes in blueprint deep-link values",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171350",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T02:10:04Z",
+      "labels": [
+        "type/security",
+        "P3"
+      ]
+    },
+    {
+      "number": 171370,
+      "title": "fix(mcp): create refreshed token files privately (CodeQL #2541)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171370",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T02:10:00Z",
+      "labels": [
+        "type/security",
+        "tool/file",
+        "tool/mcp",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171392,
+      "title": "fix(ssl): omit provider URLs from the disabled TLS warning",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171392",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:54:14Z",
+      "labels": [
+        "type/security",
+        "tool/web",
+        "P3"
+      ]
+    },
+    {
+      "number": 171377,
+      "title": "fix(dashboard): check CSS bundle containment before is_file",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171377",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:54:06Z",
+      "labels": [
+        "type/security",
+        "P3"
+      ]
+    },
+    {
+      "number": 171371,
+      "title": "fix(cli): omit saved key previews from custom endpoint setup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171371",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:50:50Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171394,
+      "title": "fix(desktop): use a fixed format for agent descriptor warnings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171394",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:50:05Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171380,
+      "title": "fix(cli): omit saved API key previews from Azure Foundry setup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171380",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:49:53Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171395,
+      "title": "fix(desktop): log gateway tab profile names as data",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171395",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:49:33Z",
+      "labels": [
+        "type/bug",
+        "P3",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171396,
+      "title": "fix(desktop): log parked gateway scopes as data",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171396",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:49:30Z",
+      "labels": [
+        "type/bug",
+        "P3"
+      ]
+    },
+    {
+      "number": 171398,
+      "title": "fix(desktop): use a fixed format for profile descriptor warnings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171398",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:49:26Z",
+      "labels": [
+        "type/bug",
+        "P3",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171400,
+      "title": "fix(desktop): log gateway dial scope and profile as data",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171400",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:49:22Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171402,
+      "title": "fix(desktop): dispatch only registered realtime events (CodeQL #2452)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171402",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:48:35Z",
+      "labels": [
+        "type/bug",
+        "P3"
+      ]
+    },
+    {
+      "number": 171406,
+      "title": "fix(desktop): keep unread marker buckets prototype-free (CodeQL #2444)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171406",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:48:29Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171410,
+      "title": "fix(desktop): key preview tab buckets by profile in a Map (CodeQL #2443)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171410",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:48:21Z",
+      "labels": [
+        "type/security",
+        "P3",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171412,
+      "title": "fix(webapp): keep exception details off the gateway OAuth callback page",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171412",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:48:16Z",
+      "labels": [
+        "type/security",
+        "provider/nous",
+        "area/auth",
+        "P3",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171411,
+      "title": "fix(profiles): keep session store diagnostics out of API errors (CodeQL #2655)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171411",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:48:01Z",
+      "labels": [
+        "type/security",
+        "P3",
+        "area/sessions",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171413,
+      "title": "fix(desktop): keep connection socket states prototype-free (CodeQL #2438)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171413",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:47:58Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171416,
+      "title": "fix(webapp): keep resolver diagnostics out of relay refusals (CodeQL #2649)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171416",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:47:53Z",
+      "labels": [
+        "type/bug",
+        "P3"
+      ]
+    },
+    {
+      "number": 171417,
+      "title": "fix(dashboard): omit launcher exceptions from backend migration responses",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171417",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:47:35Z",
+      "labels": [
+        "type/security",
+        "P3"
+      ]
+    },
+    {
+      "number": 171434,
+      "title": "fix(desktop): bind inline preview messages to the mounted frame",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171434",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:47:26Z",
+      "labels": [
+        "type/security",
+        "P3"
+      ]
+    },
+    {
+      "number": 171384,
+      "title": "fix(model-metadata): omit URL and exception from probe credential lookup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171384",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:46:51Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171382,
+      "title": "fix(model-metadata): keep probe URLs and exceptions out of live lookup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171382",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T01:46:41Z",
+      "labels": [
+        "tool/web",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171385,
+      "title": "fix(cli): omit saved API key previews from provider setup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171385",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:28:14Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171389,
+      "title": "fix(discord): omit credential previews from voice doctor",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171389",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:27:53Z",
+      "labels": [
+        "type/security",
+        "platform/discord",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171388,
+      "title": "fix(gateway): omit rejected bot tokens from startup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171388",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:27:44Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171387,
+      "title": "fix(agent): omit raw endpoints from withheld-key warnings (CodeQL #2520)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171387",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:27:36Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171383,
+      "title": "fix(cli): omit the endpoint URL from keyless probe logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171383",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:27:06Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171381,
+      "title": "fix(cli): omit the Bedrock API key prefix from setup output",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171381",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:26:50Z",
+      "labels": [
+        "type/security",
+        "provider/bedrock",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171374,
+      "title": "fix(cli): omit endpoint details from custom pool lookup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171374",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:26:11Z",
+      "labels": [
+        "type/security",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171367,
+      "title": "fix(dashboard): check bundle containment before comparing index aliases",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171367",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-17T00:01:12Z",
+      "labels": [
+        "type/security",
+        "P3"
+      ]
+    },
+    {
+      "number": 171346,
+      "title": "fix(desktop): preserve backslashes in tcsh terminal drops",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171346",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T23:39:41Z",
+      "labels": [
+        "type/bug",
+        "backend/local",
+        "P2"
+      ]
+    },
+    {
+      "number": 171343,
+      "title": "fix(system-atlas): decode HTML entities in one pass",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171343",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T23:37:32Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171340,
+      "title": "fix(line): only fetch content for numeric message ids (CodeQL #2495)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171340",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T23:36:42Z",
+      "labels": [
+        "type/security",
+        "tool/web",
+        "P3"
+      ]
+    },
+    {
+      "number": 171339,
+      "title": "fix(bluebubbles): keep attachment guid inside the attachment endpoint (CodeQL #2494)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171339",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T23:36:38Z",
+      "labels": [
+        "type/security",
+        "tool/web",
+        "P3"
+      ]
+    },
+    {
+      "number": 171347,
+      "title": "fix(desktop): escape backslashes in pasted Markdown link labels",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171347",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T23:35:47Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171074,
+      "title": "fix(desktop): launch bundled MSIX Git with its packaged Python",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171074",
+      "author": "BearHuddleston",
+      "merged_at": "2026-12-16T22:26:58Z",
+      "labels": [
+        "type/bug",
+        "P3",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171314,
+      "title": "test(windows): keep the launcher missing during the interrupted update recovery test",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171314",
+      "author": "teknium1",
+      "merged_at": "2026-12-16T22:19:30Z",
+      "labels": [
+        "type/test",
+        "P3",
+        "ci-reviewed",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171244,
+      "title": "fix(dashboard): SSH saves check the resolved destination like reads and local saves",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171244",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T21:18:50Z",
+      "labels": [
+        "backend/ssh",
+        "type/security",
+        "tool/file",
+        "P3"
+      ]
+    },
+    {
+      "number": 171144,
+      "title": "fix(oauth): show sign-in recovery for expired OAuth model picks",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171144",
+      "author": "unsupportedpastels",
+      "merged_at": "2026-12-16T22:10:34Z",
+      "labels": [
+        "type/bug",
+        "area/auth",
+        "P2"
+      ]
+    },
+    {
+      "number": 171291,
+      "title": "docs(mobile): add Nous Research Discord link to FAQ Need help section",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171291",
+      "author": "pah0315",
+      "merged_at": "2026-12-16T21:41:06Z",
+      "labels": [
+        "type/docs",
+        "tool/file",
+        "P3"
+      ]
+    },
+    {
+      "number": 169974,
+      "title": "plugin-catalog: bump nvidia-switchyard to 0.2.0 (NVIDIA Switchyard)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/169974",
+      "author": "DevArtech",
+      "merged_at": "2026-12-16T21:33:59Z",
+      "labels": [
+        "P3",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171287,
+      "title": "fix(webapp): New chat updates the address bar and survives reload without changing Desktop tabs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171287",
+      "author": "teknium1",
+      "merged_at": "2026-12-16T21:21:59Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "ci-reviewed",
+        "area/sessions",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171211,
+      "title": "fix(compaction): keep delegated goals through local and native replay",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171211",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T21:21:33Z",
+      "labels": [
+        "type/bug",
+        "tool/delegate",
+        "P2",
+        "area/compression"
+      ]
+    },
+    {
+      "number": 171210,
+      "title": "fix(cron): align queued media waits, manual run summaries and reconnect replies",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171210",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T21:21:20Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171203,
+      "title": "fix(compression): exclude suspend from loopback summary budgets",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171203",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T21:21:11Z",
+      "labels": [
+        "P2",
+        "area/compression",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171189,
+      "title": "fix(machines): isolate delegated SSH shell state and working directories",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171189",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T21:21:01Z",
+      "labels": [
+        "type/bug",
+        "backend/ssh",
+        "tool/terminal",
+        "tool/delegate",
+        "P2"
+      ]
+    },
+    {
+      "number": 171146,
+      "title": "fix(checkpoints): preserve kept turns and keep undo off the RPC reader",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171146",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T21:20:51Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171285,
+      "title": "docs(remote-access): update Web access path and add --detach",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171285",
+      "author": "unsupportedpastels",
+      "merged_at": "2026-12-16T21:20:26Z",
+      "labels": [
+        "type/docs",
+        "P3"
+      ]
+    },
+    {
+      "number": 171191,
+      "title": "docs(mobile): add public FAQ section to Hermes Mobile guide",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171191",
+      "author": "pah0315",
+      "merged_at": "2026-12-16T20:52:04Z",
+      "labels": [
+        "type/docs",
+        "P3",
+        "area/billing"
+      ]
+    },
+    {
+      "number": 171278,
+      "title": "fix(skills): only request connector guides for accounts with access",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171278",
+      "author": "teknium1",
+      "merged_at": "2026-12-16T21:08:45Z",
+      "labels": [
+        "type/bug",
+        "tool/skills",
+        "area/auth",
+        "P3",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 167886,
+      "title": "fix(composer): send from a touch tap while the Android soft keyboard is open",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/167886",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T21:02:29Z",
+      "labels": [
+        "type/bug",
+        "tool/browser",
+        "P3",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 167619,
+      "title": "fix(web): refuse locked dashboard config/env writes with 409 (HADESK-657)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/167619",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T21:02:22Z",
+      "labels": [
+        "type/security",
+        "tool/memory",
+        "tool/mcp",
+        "area/auth",
+        "area/config",
+        "P3"
+      ]
+    },
+    {
+      "number": 171274,
+      "title": "test(gateway): accept after_prepare in the setup-stop admission double",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171274",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:53:24Z",
+      "labels": [
+        "type/test",
+        "P3"
+      ]
+    },
+    {
+      "number": 171198,
+      "title": "fix(gateway): keep underscore suffixes in MEDIA filenames",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171198",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:49:09Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171251,
+      "title": "fix(webapp): keep uploads on the gateway where they started",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171251",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:31:43Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/profiles",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 170606,
+      "title": "desktop: one disk-full alert per backend, no remote folder CTA (HADESK-915)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/170606",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T20:20:15Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171176,
+      "title": "fix(delegate): align automatic continues with session and batch state",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171176",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:11:54Z",
+      "labels": [
+        "type/bug",
+        "tool/delegate",
+        "P2"
+      ]
+    },
+    {
+      "number": 171155,
+      "title": "fix(gateway): preserve long replies on Discord caption-only uploads and cap commentary",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171155",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:11:46Z",
+      "labels": [
+        "type/bug",
+        "platform/telegram",
+        "platform/discord",
+        "P2"
+      ]
+    },
+    {
+      "number": 171159,
+      "title": "fix(gateway): recheck live relay work and fence deferred admissions on stop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171159",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:11:29Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 171184,
+      "title": "fix(ci): handle missing GitLab catalog projects and retire stale delisting PRs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171184",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:11:03Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "cause/upstream"
+      ]
+    },
+    {
+      "number": 171193,
+      "title": "fix(gateway): bound Photon voice backlog and honor Telegram Bot API mounts",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171193",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:10:56Z",
+      "labels": [
+        "type/bug",
+        "tool/tts",
+        "platform/telegram",
+        "P2"
+      ]
+    },
+    {
+      "number": 171204,
+      "title": "fix(gateway): keep Docker attachments readable across sandbox reclaim",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171204",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T20:10:50Z",
+      "labels": [
+        "type/security",
+        "backend/docker",
+        "P3"
+      ]
+    },
+    {
+      "number": 170609,
+      "title": "fix(desktop): keep the shell responsive when the gateway stalls and the disk is full (HADESK-916)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/170609",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T20:08:08Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 170607,
+      "title": "fix(storage): survive a full disk in delegations, logging, and locks",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/170607",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T20:08:01Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 167896,
+      "title": "feat(desktop): undo archiving a chat from the toast and ⌘Z",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/167896",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T20:07:17Z",
+      "labels": [
+        "type/feature",
+        "P3",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 170545,
+      "title": "fix(desktop): restore Advanced-mode tab '+' button, stack sidebar New chat tabs, and close mobile drawer (HADESK-885)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/170545",
+      "author": "ghgoodreau",
+      "merged_at": "2026-12-16T20:07:07Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171055,
+      "title": "fix(clients): say a gateway that didn't answer in plain words, never the RPC method or timeout",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171055",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-16T19:04:54Z",
+      "labels": [
+        "type/bug",
+        "P3",
+        "area/i18n"
+      ]
+    },
+    {
+      "number": 171220,
+      "title": "fix(child-env): ACP, codex app-server and a dashboard chat start with the served profile's keys",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171220",
+      "author": "kshitijk4poor",
+      "merged_at": "2026-12-16T20:06:48Z",
+      "labels": [
+        "type/security",
+        "backend/local",
+        "area/auth",
+        "P3",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171223,
+      "title": "fix(gateway): keep push connected in relay mode and preserve restart status",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171223",
+      "author": "unsupportedpastels",
+      "merged_at": "2026-12-16T19:45:55Z",
+      "labels": [
+        "type/bug",
+        "P3"
+      ]
+    },
+    {
+      "number": 171190,
+      "title": "fix(desktop): preserve saved gateways across import retries, Apply and late Webapp reads",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171190",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:37:50Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171132,
+      "title": "fix(desktop): finish connector refresh after sign-in and defer late offers",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171132",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:35:02Z",
+      "labels": [
+        "type/bug",
+        "area/auth",
+        "P2",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171153,
+      "title": "fix(tui): keep rewind input ordered through paste and attachment restore",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171153",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:34:55Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171168,
+      "title": "fix(gateway): preserve cancelled reset input and keep setup stalls from blocking admission",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171168",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:34:42Z",
+      "labels": [
+        "type/bug",
+        "P2",
+        "area/sessions"
+      ]
+    },
+    {
+      "number": 171179,
+      "title": "fix(secrets): expand managed dotenv references against satellite sources",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171179",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:34:32Z",
+      "labels": [
+        "type/bug",
+        "area/auth",
+        "area/config",
+        "P2"
+      ]
+    },
+    {
+      "number": 171180,
+      "title": "fix(config): preserve an explicit Local Browser pick on first profile save",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171180",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:34:27Z",
+      "labels": [
+        "type/bug",
+        "area/config",
+        "P2",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171192,
+      "title": "fix(desktop): keep pending refreshes from replacing a newer saved gateway sign-in",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171192",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:34:12Z",
+      "labels": [
+        "type/bug",
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171194,
+      "title": "fix(gateway): match handoff group and thread keys to session store policy",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171194",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:34:06Z",
+      "labels": [
+        "type/bug",
+        "area/config",
+        "P2",
+        "area/sessions",
+        "area/profiles"
+      ]
+    },
+    {
+      "number": 171136,
+      "title": "fix(webapp): protect saved gateways and wait for the current OAuth sign-in",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171136",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T19:31:38Z",
+      "labels": [
+        "type/bug",
+        "provider/nous",
+        "area/auth",
+        "P2",
+        "area/webapp"
+      ]
+    },
+    {
+      "number": 171175,
+      "title": "fix(gateway): keep inherited launch secrets while a branch commits",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171175",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T18:12:54Z",
+      "labels": [
+        "type/bug",
+        "area/auth",
+        "P2"
+      ]
+    },
+    {
+      "number": 171174,
+      "title": "fix(local-runtime): refit idle prompt caches when Windows commit room changes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171174",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T18:12:44Z",
+      "labels": [
+        "type/bug",
+        "P3",
+        "area/local-models",
+        "os/windows"
+      ]
+    },
+    {
+      "number": 171172,
+      "title": "fix(gateway): deliver approval timeouts and honor Deny-only text prompts",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171172",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T18:09:24Z",
+      "labels": [
+        "type/bug",
+        "platform/telegram",
+        "P2"
+      ]
+    },
+    {
+      "number": 171152,
+      "title": "fix(telegram): recover overflow replies, route listed topics and preserve typed answers and stop boundaries",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171152",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T17:52:23Z",
+      "labels": [
+        "type/bug",
+        "platform/telegram",
+        "P2"
+      ]
+    },
+    {
+      "number": 171103,
+      "title": "fix(desktop): match browser sign-in confirmations to Hermes typography and colors",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171103",
+      "author": "austinpickett",
+      "merged_at": "2026-12-16T17:31:23Z",
+      "labels": [
+        "area/auth",
+        "P3"
+      ]
+    },
+    {
+      "number": 171111,
+      "title": "Desktop explains a reloaded window or an abnormal last quit, with logs and help",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171111",
+      "author": "teknium1",
+      "merged_at": "2026-12-16T17:11:12Z",
+      "labels": [
+        "type/feature",
+        "P3",
+        "ci-reviewed"
+      ]
+    },
+    {
+      "number": 171130,
+      "title": "fix(ssh): keep independent gateway stores from replacing each other’s remote serve",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171130",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T17:05:21Z",
+      "labels": [
+        "type/bug",
+        "backend/ssh",
+        "P2"
+      ]
+    },
+    {
+      "number": 171127,
+      "title": "fix(plugins): keep abandoned hosted loads from registering on reload",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171127",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T17:05:13Z",
+      "labels": [
+        "type/bug",
+        "P2"
+      ]
+    },
+    {
+      "number": 170653,
+      "title": "feat(dashboard): make the cloud agent the authority over its imports",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/170653",
+      "author": "c2h5oh",
+      "merged_at": "2026-12-16T16:09:54Z",
+      "labels": [
+        "type/feature",
+        "P3"
+      ]
+    }
+  ],
+  "created_pulls": [
+    {
+      "number": 171803,
+      "title": "fix(tools): count a managed-scope provider pin as the selection",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171803",
+      "author": "csabatatrai",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:51:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171802,
+      "title": "fix(agent): avoid shrinking conversation history for response size errors",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171802",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:51:34Z",
+      "merged_at": null
+    },
+    {
+      "number": 171801,
+      "title": "fix(desktop): keep sidebar chats in place during background tool calls",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171801",
+      "author": "BearHuddleston",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:43:00Z",
+      "merged_at": null
+    },
+    {
+      "number": 171799,
+      "title": "fix(desktop): explain when a remote chat cannot steer or stop a subagent",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171799",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:42:25Z",
+      "merged_at": null
+    },
+    {
+      "number": 171797,
+      "title": "fix(tools): distinguish refusals from unknown execution outcomes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171797",
+      "author": "ThePickle31",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:37:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171796,
+      "title": "fix(tools): bind plugin approvals to the selected tool registration",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171796",
+      "author": "ThePickle31",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:36:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171793,
+      "title": "fix(tools): repair malformed tool_call JSON before rejecting",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171793",
+      "author": "Yornik",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:28:15Z",
+      "merged_at": null
+    },
+    {
+      "number": 171792,
+      "title": "fix(gateway): skip gateway processes in a foreign filesystem root",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171792",
+      "author": "cdunwody",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:25:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171790,
+      "title": "fix(skills-guard): treat os.open() write flags as a write, not a credential read",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171790",
+      "author": "pxxD1998",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:22:15Z",
+      "merged_at": null
+    },
+    {
+      "number": 171788,
+      "title": "plugin-catalog: bump invezgo to 1.1.1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171788",
+      "author": "frxldi-xyz",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:17:06Z",
+      "merged_at": null
+    },
+    {
+      "number": 171787,
+      "title": "fix(tools): wait out plugin reloads before deferred tool lookup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171787",
+      "author": "ThePickle31",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:16:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171786,
+      "title": "feat(desktop): add notes to a generated page and review them in the chat draft",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171786",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:13:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171785,
+      "title": "fix(approval): preserve escapes through quote-aware detection passes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171785",
+      "author": "erywim",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:12:20Z",
+      "merged_at": null
+    },
+    {
+      "number": 171784,
+      "title": "fix: skip archived history when pruning shadowed checkpoints",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171784",
+      "author": "hexwander",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:10:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171783,
+      "title": "fix(compression): an iterative compaction writes only what changed",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171783",
+      "author": "GottZ",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:10:04Z",
+      "merged_at": null
+    },
+    {
+      "number": 171782,
+      "title": "plugin-catalog: add bettercallclaude-international",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171782",
+      "author": "fedec65",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:04:03Z",
+      "merged_at": null
+    },
+    {
+      "number": 171781,
+      "title": "feat(plugin-catalog): add hummingbird plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171781",
+      "author": "BigBossRabbit",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:01:35Z",
+      "merged_at": null
+    },
+    {
+      "number": 171780,
+      "title": "feat(plugin-catalog): add magpie plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171780",
+      "author": "BigBossRabbit",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:01:27Z",
+      "merged_at": null
+    },
+    {
+      "number": 171779,
+      "title": "feat(plugin-catalog): add bowerbird plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171779",
+      "author": "BigBossRabbit",
+      "state": "OPEN",
+      "created_at": "2026-12-17T15:01:18Z",
+      "merged_at": null
+    },
+    {
+      "number": 171778,
+      "title": "feat(desktop): sign one browser out of Web access without disconnecting the others",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171778",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:59:59Z",
+      "merged_at": null
+    },
+    {
+      "number": 171777,
+      "title": "fix(pm): override numpy to 2.3.5 on pre-x86-64-v2 CPUs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171777",
+      "author": "theVinesh",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:59:59Z",
+      "merged_at": null
+    },
+    {
+      "number": 171775,
+      "title": "fix(gemini): normalize versioned Interactions endpoints (#171728)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171775",
+      "author": "kumathon96",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:54:40Z",
+      "merged_at": null
+    },
+    {
+      "number": 171774,
+      "title": "fix(voice): preserve single spoken acknowledgments",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171774",
+      "author": "fuadsn",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:49:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171773,
+      "title": "fix(titles): count newer Han characters when filtering session titles",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171773",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:49:09Z",
+      "merged_at": null
+    },
+    {
+      "number": 171769,
+      "title": "feat(plugin-catalog): add reapx-tiktok plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171769",
+      "author": "BigBossRabbit",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T14:33:31Z",
+      "merged_at": null
+    },
+    {
+      "number": 171767,
+      "title": "feat(plugin-catalog): add reapx-instagram plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171767",
+      "author": "BigBossRabbit",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T14:33:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171766,
+      "title": "feat(plugin-catalog): add reapx-youtube plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171766",
+      "author": "BigBossRabbit",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T14:32:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171765,
+      "title": "fix(desktop): stop naming a missing main as the repo's default branch",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171765",
+      "author": "pxxD1998",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:32:11Z",
+      "merged_at": null
+    },
+    {
+      "number": 171763,
+      "title": "fix(desktop): ignore stale Hugging Face search and file listings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171763",
+      "author": "rayjun",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:23:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171762,
+      "title": "fix(desktop): keep provider setup visible when reopened after Begin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171762",
+      "author": "dean-yates",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:20:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171761,
+      "title": "fix(gateway): name group chat members by display name in the turn prompt",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171761",
+      "author": "theRealMarkCastillo",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:18:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171758,
+      "title": "Preview approval modes against recent work in Desktop and the CLI",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171758",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:09:43Z",
+      "merged_at": null
+    },
+    {
+      "number": 171757,
+      "title": "fix(gateway): keep clarify batch pending when no viewer is connected (#171566)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171757",
+      "author": "andreygaag",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:07:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171754,
+      "title": "fix(gateway): a platform this boot won't start keeps no status from an earlier process",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171754",
+      "author": "sly321-pixel",
+      "state": "OPEN",
+      "created_at": "2026-12-17T14:00:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171753,
+      "title": "chore(catalog): repin qdrant-memory to 0.8.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171753",
+      "author": "cnkang",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:57:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171752,
+      "title": "fix(voice): include gemini-live-1 in the Gemini Live model list",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171752",
+      "author": "dacheah",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:52:35Z",
+      "merged_at": null
+    },
+    {
+      "number": 171749,
+      "title": "Add antigravity-direct-provider to the plugin catalog",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171749",
+      "author": "fgvilches",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:47:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171748,
+      "title": "fix(skills): keep the last word that fits before a line break",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171748",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:46:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171745,
+      "title": "fix(desktop): keep pasted video files in the active chat",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171745",
+      "author": "BearHuddleston",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:43:16Z",
+      "merged_at": null
+    },
+    {
+      "number": 171744,
+      "title": "fix(desktop): keep completed checklists closed on chat switches",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171744",
+      "author": "BearHuddleston",
+      "state": "MERGED",
+      "created_at": "2026-12-17T13:40:01Z",
+      "merged_at": "2026-12-17T14:52:23Z"
+    },
+    {
+      "number": 171742,
+      "title": "plugin-catalog: bump lithermes to 1.1.2",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171742",
+      "author": "wjgoarxiv",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:34:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171740,
+      "title": "fix(browser): stop task-owned CDP supervisors without cached sessions",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171740",
+      "author": "easedai",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:26:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171739,
+      "title": "fix(approval): ask again in open chats after an Always allow rule is removed",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171739",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:25:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171738,
+      "title": "plugin-catalog: holographic 0.54.1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171738",
+      "author": "itpartypattaya",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:17:00Z",
+      "merged_at": null
+    },
+    {
+      "number": 171736,
+      "title": "fix(process): treat out-of-range PIDs as not running in two remaining liveness probes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171736",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:15:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171734,
+      "title": "fix(webapp): keep dark mode through startup and reload",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171734",
+      "author": "BearHuddleston",
+      "state": "MERGED",
+      "created_at": "2026-12-17T13:08:29Z",
+      "merged_at": "2026-12-17T14:10:29Z"
+    },
+    {
+      "number": 171733,
+      "title": "fix(todo): roll back mixed merges containing a non-object item",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171733",
+      "author": "xinyi-hou",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:08:28Z",
+      "merged_at": null
+    },
+    {
+      "number": 171732,
+      "title": "fix(guard): skip the remote-read fallback on the local backend",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171732",
+      "author": "djbclark",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:05:26Z",
+      "merged_at": null
+    },
+    {
+      "number": 171731,
+      "title": "feat(files): serve a file from the user's own computer through the device route",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171731",
+      "author": "Arqveid",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T13:04:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171730,
+      "title": "skills: rewrite three index descriptions as triggers",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171730",
+      "author": "sapeyasapeya-create",
+      "state": "OPEN",
+      "created_at": "2026-12-17T13:01:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171726,
+      "title": "feat(plugin-catalog): add BlitzGraph",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171726",
+      "author": "lveillard",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:51:36Z",
+      "merged_at": null
+    },
+    {
+      "number": 171724,
+      "title": "plugin-catalog: add lobby-multiplayer (Build Lobby)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171724",
+      "author": "hunterlaidlawwork",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:42:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171722,
+      "title": "plugin-catalog: hermes-dreaming 3.15.1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171722",
+      "author": "itpartypattaya",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:36:53Z",
+      "merged_at": null
+    },
+    {
+      "number": 171720,
+      "title": "Load language packs on demand and restore saved languages on upgrade",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171720",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:30:28Z",
+      "merged_at": null
+    },
+    {
+      "number": 171719,
+      "title": "fix(email): accept aligned DKIM header.i in Authentication-Results",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171719",
+      "author": "ron-makes-systems",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:30:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171717,
+      "title": "perf(version): find the release by walking back from HEAD, not the whole history",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171717",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:24:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171716,
+      "title": "fix(cli): fall back to provider timeouts for invalid model values",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171716",
+      "author": "arun-khatua",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:23:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171714,
+      "title": "fix(cron): reject unknown toolset names in a job's enabled_toolsets",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171714",
+      "author": "jaypea",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:19:12Z",
+      "merged_at": null
+    },
+    {
+      "number": 171713,
+      "title": "chore(plugin-catalog): bump Little Canary to 0.5.2",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171713",
+      "author": "roli-lpci",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:15:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171709,
+      "title": "feat(gateway): mark the streamed trailing footer send with a metadata flag",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171709",
+      "author": "ysun0804",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:02:15Z",
+      "merged_at": null
+    },
+    {
+      "number": 171708,
+      "title": "Keep one /goal reminder queued and wait for subagents, not terminal jobs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171708",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T12:02:03Z",
+      "merged_at": "2026-12-17T17:15:36Z"
+    },
+    {
+      "number": 171707,
+      "title": "fix(desktop): prefer the bundled cua-driver for this computer",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171707",
+      "author": "lvgvs",
+      "state": "OPEN",
+      "created_at": "2026-12-17T12:00:28Z",
+      "merged_at": null
+    },
+    {
+      "number": 171704,
+      "title": "fix(desktop): send attachments with goals, skills, side questions and other agent commands",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171704",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T11:57:22Z",
+      "merged_at": "2026-12-17T17:16:20Z"
+    },
+    {
+      "number": 171701,
+      "title": "fix(gateway): stop only a one-shot run's own turn when its last viewer drops",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171701",
+      "author": "frankdilo",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:49:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171699,
+      "title": "feat(catalog): register official language packs and describe downloadable locales",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171699",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:48:32Z",
+      "merged_at": null
+    },
+    {
+      "number": 171698,
+      "title": "feat(desktop): add Auth proxy remote connection auth",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171698",
+      "author": "FedotCompot",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:46:57Z",
+      "merged_at": null
+    },
+    {
+      "number": 171697,
+      "title": "feat(plugin-catalog): add lucideseo",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171697",
+      "author": "lucideseo",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:44:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171696,
+      "title": "fix(desktop): stage local audio/video clips by path instead of a 64 MiB HTTP upload",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171696",
+      "author": "salihsungur",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:44:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171695,
+      "title": "Add Webex Suite MCP connector (OAuth onboarding pending)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171695",
+      "author": "prajithnr",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:44:09Z",
+      "merged_at": null
+    },
+    {
+      "number": 171693,
+      "title": "plugin-catalog: add hermes-context-monitor",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171693",
+      "author": "Urist-Mc-Urist",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:42:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171692,
+      "title": "ci(i18n): propose reviewed language pack pins from public main",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171692",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:42:35Z",
+      "merged_at": null
+    },
+    {
+      "number": 171689,
+      "title": "fix(prompt-suggestions): stale TUI ghost, backtrack hint, Desktop Esc, OpenAI effort rule in its transport",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171689",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:29:18Z",
+      "merged_at": null
+    },
+    {
+      "number": 171688,
+      "title": "fix(auth): resolve provider-declared env names from the served profile's isolated scope",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171688",
+      "author": "todoryakimov",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:27:33Z",
+      "merged_at": null
+    },
+    {
+      "number": 171686,
+      "title": "feat(catalog): add Blotato portable social publishing plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171686",
+      "author": "Rexon-Pambujya",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:17:43Z",
+      "merged_at": null
+    },
+    {
+      "number": 171684,
+      "title": "feat(desktop): offer OAuth after Market plugin installation",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171684",
+      "author": "simonzhou-soldy",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:11:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171681,
+      "title": "feat(plugin-catalog): add wisp 0.1.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171681",
+      "author": "erhnysr",
+      "state": "OPEN",
+      "created_at": "2026-12-17T11:00:05Z",
+      "merged_at": null
+    },
+    {
+      "number": 171680,
+      "title": "feat(plugin-catalog): add Kling AI CN plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171680",
+      "author": "klingai-developer",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:54:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171679,
+      "title": "feat(desktop): group Soldy connections under AI media",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171679",
+      "author": "simonzhou-soldy",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:53:08Z",
+      "merged_at": null
+    },
+    {
+      "number": 171676,
+      "title": "feat(desktop): reveal unchanged lines around edits in Review",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171676",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:46:43Z",
+      "merged_at": null
+    },
+    {
+      "number": 171674,
+      "title": "fix(agent): recover from bare reasoning-effort enum rejections",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171674",
+      "author": "mercant1982",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:44:25Z",
+      "merged_at": null
+    },
+    {
+      "number": 171668,
+      "title": "feat(plugin-catalog): add oriane plugin at 4581c1eab855 (1.0.2)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171668",
+      "author": "oriane-distributor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:40:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171667,
+      "title": "fix(desktop): keep Windows Hermes shortcuts working across packaged updates",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171667",
+      "author": "xxxigm",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T10:26:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171666,
+      "title": "feat(icons): real Liquid Glass field and glass glyph for the layered app icon",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171666",
+      "author": "peakbluealbum",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:26:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171664,
+      "title": "fix(files): let agents recover reads and searches after compaction",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171664",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:23:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171663,
+      "title": "fix(pm): normalize legacy empty disabled plugin selection",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171663",
+      "author": "zyab1ik",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:22:20Z",
+      "merged_at": null
+    },
+    {
+      "number": 171660,
+      "title": "feat(plugin-catalog): add conversation-timeline plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171660",
+      "author": "Azawa2000",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:19:36Z",
+      "merged_at": null
+    },
+    {
+      "number": 171659,
+      "title": "fix(persistence): serve state.db writer mutex waiters in FIFO order",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171659",
+      "author": "mengzhongjie",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:16:33Z",
+      "merged_at": null
+    },
+    {
+      "number": 171658,
+      "title": "fix(gateway): deliver waiting messages and background results in one turn",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171658",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T10:13:00Z",
+      "merged_at": "2026-12-17T11:13:20Z"
+    },
+    {
+      "number": 171656,
+      "title": "fix(files): stop telling agents changed reads and searches are unchanged",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171656",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:08:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171655,
+      "title": "fix(prompt-suggestions): reopened conversations get suggestions again (follow-up #169338)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171655",
+      "author": "kshitijk4poor",
+      "state": "MERGED",
+      "created_at": "2026-12-17T10:06:51Z",
+      "merged_at": "2026-12-17T10:55:41Z"
+    },
+    {
+      "number": 171654,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171654",
+      "author": "hermes-seaeye",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:04:42Z",
+      "merged_at": null
+    },
+    {
+      "number": 171653,
+      "title": "feat(plugin-catalog): add nophish (nophi.sh)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171653",
+      "author": "nophi-sh",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:01:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171652,
+      "title": "feat(delegation): combine approved questions into one follow-up for a finished teammate",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171652",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T10:01:31Z",
+      "merged_at": null
+    },
+    {
+      "number": 171651,
+      "title": "plugin-catalog: followup-chips 1.4.6",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171651",
+      "author": "nuonrg",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:57:42Z",
+      "merged_at": null
+    },
+    {
+      "number": 171650,
+      "title": "chore(plugin-catalog): babelii-diofis v0.4.4",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171650",
+      "author": "hendoriku",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:56:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171648,
+      "title": "test(desktop): isolate updater fixtures from real profile databases",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171648",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:54:16Z",
+      "merged_at": null
+    },
+    {
+      "number": 171646,
+      "title": "fix(desktop): sending an attachment interrupts the running reply in Interrupt mode",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171646",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T09:48:12Z",
+      "merged_at": "2026-12-17T11:29:57Z"
+    },
+    {
+      "number": 171644,
+      "title": "fix(auxiliary): keep Anthropic usage fields so direct-Anthropic aux calls are counted",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171644",
+      "author": "filipcons",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:39:18Z",
+      "merged_at": null
+    },
+    {
+      "number": 171643,
+      "title": "Add hermes-lang-tr Turkish language pack to plugin catalog",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171643",
+      "author": "neekimyong",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T09:37:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171642,
+      "title": "catalog: fish-audio 1.18.2",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171642",
+      "author": "100yenadmin",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:34:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171639,
+      "title": "feat(desktop): choose where a routine runs and copy it paused to another machine",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171639",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:31:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171635,
+      "title": "feat(plugin-catalog): add travel-fare-finder plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171635",
+      "author": "afzalbuilds",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:25:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171634,
+      "title": "feat(plugin-catalog): add job-market-research plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171634",
+      "author": "afzalbuilds",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:25:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171633,
+      "title": "feat(plugin-catalog): add business-verification plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171633",
+      "author": "afzalbuilds",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:25:42Z",
+      "merged_at": null
+    },
+    {
+      "number": 171632,
+      "title": "feat(plugin-catalog): add real-estate-research plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171632",
+      "author": "afzalbuilds",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:25:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171627,
+      "title": "Add plugin PII Masker",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171627",
+      "author": "microweb10",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:17:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171623,
+      "title": "fix(gateway): holds_admission counts only the current epoch rows so a dead-epoch started row does not skip auto-resume",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171623",
+      "author": "tenhkspark",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:11:13Z",
+      "merged_at": null
+    },
+    {
+      "number": 171622,
+      "title": "test(compression): preserve browser navigation targets in deterministic handoffs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171622",
+      "author": "YANS311",
+      "state": "OPEN",
+      "created_at": "2026-12-17T09:03:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171621,
+      "title": "feat(local-models): let users cancel a model download",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171621",
+      "author": "salihsungur",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:59:59Z",
+      "merged_at": null
+    },
+    {
+      "number": 171620,
+      "title": "chore(plugin-catalog): bump BrowserPaw to 5.2.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171620",
+      "author": "GoldenLoaf24h",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:59:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171618,
+      "title": "feat(tools): let read_file pick up where a long line was cut off",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171618",
+      "author": "helix4u",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:52:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171617,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171617",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T08:47:11Z",
+      "merged_at": null
+    },
+    {
+      "number": 171616,
+      "title": "chore(plugin-catalog): update pure-language to 0.3.13",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171616",
+      "author": "joowon-jang",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:42:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171615,
+      "title": "fix(update): let a stalled origin tag fall back to the published release",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171615",
+      "author": "djsanchezsuarez",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:42:33Z",
+      "merged_at": null
+    },
+    {
+      "number": 171614,
+      "title": "fix(desktop): page expanded portal project chats instead of mounting every loaded session",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171614",
+      "author": "Slaventuss",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:42:24Z",
+      "merged_at": null
+    },
+    {
+      "number": 171613,
+      "title": "fix(observability): let shared-metrics sender wait out SQLite write-lock contention",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171613",
+      "author": "yazzang-homelab",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:40:59Z",
+      "merged_at": null
+    },
+    {
+      "number": 171612,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171612",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T08:36:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171610,
+      "title": "fix(compression): report invalid max_tokens values without shortening the conversation",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171610",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:29:35Z",
+      "merged_at": null
+    },
+    {
+      "number": 171609,
+      "title": "feat(desktop): let plugins confirm that a fresh chat accepted their exact message",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171609",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:26:15Z",
+      "merged_at": null
+    },
+    {
+      "number": 171605,
+      "title": "feat(desktop): add an Audio tab to the redesigned Library",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171605",
+      "author": "Joe-Kneeland",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:14:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171601,
+      "title": "feat: hand a reviewed plan to a named executor without switching chat models",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171601",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:07:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171600,
+      "title": "fix(desktop): stop clipping ordered-list numbers in Portal replies",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171600",
+      "author": "Murali-lns",
+      "state": "OPEN",
+      "created_at": "2026-12-17T08:06:05Z",
+      "merged_at": null
+    },
+    {
+      "number": 171598,
+      "title": "fix(sessions): back-fill pinned rows only on the first /api/sessions page",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171598",
+      "author": "dacheah",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:51:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171595,
+      "title": "feat(plugin-catalog): add Codex Workspace for Desktop and Webapp",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171595",
+      "author": "echodyn",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:48:41Z",
+      "merged_at": null
+    },
+    {
+      "number": 171594,
+      "title": "fix(computer-use): on macOS, the next private session stops a cua-driver helper left running by a killed Hermes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171594",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T07:42:58Z",
+      "merged_at": "2026-12-17T08:39:21Z"
+    },
+    {
+      "number": 171593,
+      "title": "fix(gateway): honor /api/ws ?profile= and keep the remote silence probe profile-visible",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171593",
+      "author": "hujingyu",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:41:46Z",
+      "merged_at": null
+    },
+    {
+      "number": 171592,
+      "title": "fix(tests): turn-timing and host-terminal close tests stop failing on busy or shared CI runs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171592",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T07:39:50Z",
+      "merged_at": "2026-12-17T08:38:40Z"
+    },
+    {
+      "number": 171591,
+      "title": "fix(agent,gateway): never open bounded or compressed history on assistant tool_calls (#121880)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171591",
+      "author": "kshitijk4poor",
+      "state": "MERGED",
+      "created_at": "2026-12-17T07:35:39Z",
+      "merged_at": "2026-12-17T09:13:32Z"
+    },
+    {
+      "number": 171590,
+      "title": "fix(approval): scope launchctl Hermes check to launchctl targets",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171590",
+      "author": "Jyotiraditya21-bug",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:33:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171589,
+      "title": "fix(desktop): strip bot avatar data URLs from localStorage and drop legacy bot-meta v1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171589",
+      "author": "tylerjharden",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:32:43Z",
+      "merged_at": null
+    },
+    {
+      "number": 171586,
+      "title": "feat(approvals): explain why a command still needs permission",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171586",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:27:26Z",
+      "merged_at": null
+    },
+    {
+      "number": 171583,
+      "title": "feat(computer-use): ordered batches of existing input actions in one call",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171583",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:15:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171581,
+      "title": "fix(gateway): keep intentional plugin silence quiet on LOCAL routes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171581",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T07:08:39Z",
+      "merged_at": "2026-12-17T08:46:32Z"
+    },
+    {
+      "number": 171578,
+      "title": "fix(desktop): name a folder by the project that declares it, not by a filed chat",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171578",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T07:02:48Z",
+      "merged_at": "2026-12-17T08:45:45Z"
+    },
+    {
+      "number": 171577,
+      "title": "fix(compression): keep the session after a compaction write failure",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171577",
+      "author": "RicLumen",
+      "state": "OPEN",
+      "created_at": "2026-12-17T07:02:25Z",
+      "merged_at": null
+    },
+    {
+      "number": 171575,
+      "title": "fix(tui_gateway): opening an existing chat no longer fires a plugin reset (salvage #156623)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171575",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T06:59:28Z",
+      "merged_at": "2026-12-17T08:35:49Z"
+    },
+    {
+      "number": 171574,
+      "title": "Your own reference notes no longer freeze built-in skill updates",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171574",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T06:58:37Z",
+      "merged_at": "2026-12-17T08:35:03Z"
+    },
+    {
+      "number": 171573,
+      "title": "feat(subagents): explain missing reports in the original conversation",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171573",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:56:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171572,
+      "title": "fix(gateway): a refused session create retry names the fields that changed",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171572",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T06:56:47Z",
+      "merged_at": "2026-12-17T08:48:14Z"
+    },
+    {
+      "number": 171571,
+      "title": "fix: Claude subscription chats show their real prompt-cache window and expiry",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171571",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T06:54:57Z",
+      "merged_at": "2026-12-17T08:34:13Z"
+    },
+    {
+      "number": 171570,
+      "title": "fix(agent): restore the current context limit after a fallback",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171570",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:52:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171569,
+      "title": "feat(agent): deterministic eligibility and execution-layer action refusal for safe answer-only recovery continuations",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171569",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:52:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171568,
+      "title": "fix(compression): keep throughput quotas out of the cached context window",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171568",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:51:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171567,
+      "title": "plugin-catalog: add polarrank (Polar Rank MCP connector)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171567",
+      "author": "antoinersx",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:48:54Z",
+      "merged_at": null
+    },
+    {
+      "number": 171565,
+      "title": "perf(files): run managed ripgrep directly on Windows",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171565",
+      "author": "helix4u",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:45:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171564,
+      "title": "fix(i18n): localize model switch confirmation warnings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171564",
+      "author": "VekariaNeel",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:44:10Z",
+      "merged_at": null
+    },
+    {
+      "number": 171563,
+      "title": "fix(desktop): bind Stop requests to original execution generation and deliver on verified reconnect",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171563",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:44:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171561,
+      "title": "fix(config): a provider picked in Settings or with config set drops the legacy use_gateway",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171561",
+      "author": "shvuuuu",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:42:39Z",
+      "merged_at": null
+    },
+    {
+      "number": 171560,
+      "title": "feat(catalog): add JooVoice for outbound calls in Hermes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171560",
+      "author": "thebowlboy",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:42:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171559,
+      "title": "test(desktop): isolate Markdown image-scan timing from other threads",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171559",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:38:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171557,
+      "title": "fix(ai-gateway): show the full live model catalog in the /model picker",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171557",
+      "author": "feelthefusion",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:34:54Z",
+      "merged_at": null
+    },
+    {
+      "number": 171556,
+      "title": "feat(plugin-catalog): add gemini-studio",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171556",
+      "author": "AndrewMason7",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:34:24Z",
+      "merged_at": null
+    },
+    {
+      "number": 171554,
+      "title": "fix(gateway): detached managed-worker handoff with pending-save reconciliation and durable unverified holds",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171554",
+      "author": "kshitijk4poor",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:32:10Z",
+      "merged_at": null
+    },
+    {
+      "number": 171552,
+      "title": "feat(plugin-catalog): add ZettelForge case review for the local CLI",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171552",
+      "author": "rolandpg",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:30:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171550,
+      "title": "Add pollinations plugin to catalog (2.0.0)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171550",
+      "author": "greythx",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:29:03Z",
+      "merged_at": null
+    },
+    {
+      "number": 171549,
+      "title": "fix(docker): the image bakes every extra a native bundle does, firecrawl included",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171549",
+      "author": "IAvecilla",
+      "state": "MERGED",
+      "created_at": "2026-12-17T06:26:52Z",
+      "merged_at": "2026-12-17T06:54:26Z"
+    },
+    {
+      "number": 171546,
+      "title": "feat(plugin-catalog): add lightning-enable",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171546",
+      "author": "refined-element",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:22:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171542,
+      "title": "fix(desktop): open hermes:// links through the Linux launcher",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171542",
+      "author": "ThePickle31",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:16:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171541,
+      "title": "feat(plugins): control automatic update notices per profile",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171541",
+      "author": "GodsBoy",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:16:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171539,
+      "title": "chore(version): set hermes-agent version to 1.0.6",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171539",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T06:14:11Z",
+      "merged_at": "2026-12-17T15:20:31Z"
+    },
+    {
+      "number": 171538,
+      "title": "feat(secrets): add native 1Password Environments support",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171538",
+      "author": "Neko-uki",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:12:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171537,
+      "title": "fix(tui-gateway): include read state in RPC session rows",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171537",
+      "author": "devloper961-maker",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:04:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171536,
+      "title": "feat(desktop): move a pinned chat to the top of Pinned when it replies",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171536",
+      "author": "dashercammmmmmm",
+      "state": "OPEN",
+      "created_at": "2026-12-17T06:03:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171533,
+      "title": "fix(webapp): reopen retained chat attachments under a locked workspace root",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171533",
+      "author": "lowlandsheperd",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:57:53Z",
+      "merged_at": null
+    },
+    {
+      "number": 171531,
+      "title": "fix(desktop): close the HUD when Dock activation restores the main window",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171531",
+      "author": "ej-sanmartin",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:56:08Z",
+      "merged_at": null
+    },
+    {
+      "number": 171530,
+      "title": "fix(desktop): grant the macOS Contacts entitlement so the TCC prompt can appear",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171530",
+      "author": "ej-sanmartin",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:53:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171528,
+      "title": "docs(gitnexus-explorer): pick the cloudflared build for the host and ask before opening the tunnel",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171528",
+      "author": "ej-sanmartin",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:52:20Z",
+      "merged_at": null
+    },
+    {
+      "number": 171527,
+      "title": "fix(tools): avoid assuming Hermes Desktop for linked computers",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171527",
+      "author": "xuexiaowengh",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:52:12Z",
+      "merged_at": null
+    },
+    {
+      "number": 171524,
+      "title": "perf(files): read local Windows files without spawning Git Bash",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171524",
+      "author": "helix4u",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:34:00Z",
+      "merged_at": null
+    },
+    {
+      "number": 171522,
+      "title": "Bot Chat recognizes the name you chose and starts setup help with one step",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171522",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-17T05:28:48Z",
+      "merged_at": "2026-12-17T06:43:26Z"
+    },
+    {
+      "number": 171518,
+      "title": "fix(desktop): allow continued subagents with a new delegation_id to appear",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171518",
+      "author": "peetteerr",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:23:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171517,
+      "title": "Desktop: run a chat reply's shell code block in a new terminal tab",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171517",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T05:17:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171515,
+      "title": "fix(ci): warm install E2E caches only at the workflow revision",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171515",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T04:51:11Z",
+      "merged_at": "2026-12-17T15:20:19Z"
+    },
+    {
+      "number": 171513,
+      "title": "fix(terminal): surface the first diagnostic hidden by output truncation",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171513",
+      "author": "helix4u",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:48:05Z",
+      "merged_at": null
+    },
+    {
+      "number": 171512,
+      "title": "feat(desktop): review an earlier coding turn from its reply or compare from a chosen base",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171512",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:46:48Z",
+      "merged_at": null
+    },
+    {
+      "number": 171511,
+      "title": "fix(desktop): make attachment remove controls accessible",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171511",
+      "author": "piyushh62",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:44:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171509,
+      "title": "fix(desktop): close the plugin details dialog after uninstall in Hermes Market",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171509",
+      "author": "weeix",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:41:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171508,
+      "title": "test(conformance): add slack-user-mention vector",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171508",
+      "author": "benbarclay",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:37:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171507,
+      "title": "feat(plugin-catalog): bump hermes-shortcuts to 0.3.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171507",
+      "author": "sergo565456",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:34:39Z",
+      "merged_at": null
+    },
+    {
+      "number": 171506,
+      "title": "Keep a late-registered context engine, give 413 recovery a real attempt, and skip FAILED run documents",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171506",
+      "author": "yorha-operator",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:32:39Z",
+      "merged_at": null
+    },
+    {
+      "number": 171505,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171505",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T04:26:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171503,
+      "title": "feat(acp): opt-in session/list for TUI, CLI and Desktop chats",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171503",
+      "author": "nahyeongjin1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:19:45Z",
+      "merged_at": null
+    },
+    {
+      "number": 171502,
+      "title": "feat(ci): mirror the docs catalog feeds to R2 and purge CDN77 on main",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171502",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T04:19:04Z",
+      "merged_at": "2026-12-17T04:39:36Z"
+    },
+    {
+      "number": 171501,
+      "title": "fix(deps): update workspace glob 10 and 13 to 14.0.6 and refresh the Nix hash",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171501",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T04:14:45Z",
+      "merged_at": "2026-12-17T04:25:04Z"
+    },
+    {
+      "number": 171500,
+      "title": "feat: read the model and plugin catalogs from hermes-assets first",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171500",
+      "author": "alt-glitch",
+      "state": "MERGED",
+      "created_at": "2026-12-17T04:11:12Z",
+      "merged_at": "2026-12-17T04:51:46Z"
+    },
+    {
+      "number": 171499,
+      "title": "perf: align plain Markdown table rows faster without changing formatting",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171499",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T04:03:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171498,
+      "title": "ci: mirror the client feeds to hermes-assets after each docs deploy",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171498",
+      "author": "alt-glitch",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T04:03:04Z",
+      "merged_at": null
+    },
+    {
+      "number": 171496,
+      "title": "fix(agent): wrap Hosted Artifacts reads as untrusted tool output",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171496",
+      "author": "alt-glitch",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:57:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171494,
+      "title": "feat(cli): hermes sessions release - free a session whose turn will never finish",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171494",
+      "author": "sky2004122",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:53:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171493,
+      "title": "perf(gateway): split long replies faster when there are no Markdown links to check",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171493",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:53:32Z",
+      "merged_at": null
+    },
+    {
+      "number": 171492,
+      "title": "fix(gateway): a session that ENDED must stop being named as in-flight work (#171456)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171492",
+      "author": "sky2004122",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:52:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171491,
+      "title": "fix(gateway): end interrupted cron run sessions so Inbox stops showing them as running",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171491",
+      "author": "princejain756",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:50:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171490,
+      "title": "fix(mcp): identify Hermes by the CIMD document on hermesagent.com",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171490",
+      "author": "alt-glitch",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:50:04Z",
+      "merged_at": null
+    },
+    {
+      "number": 171489,
+      "title": "feat(matrix): add exclusive bot mentions for shared rooms",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171489",
+      "author": "piyushh62",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:45:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171488,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171488",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T03:38:26Z",
+      "merged_at": null
+    },
+    {
+      "number": 171487,
+      "title": "fix(desktop): wait for paused package gateways to exit before Microsoft Store update install",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171487",
+      "author": "helix4u",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:32:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171485,
+      "title": "fix(photon): pin css-what 8.1.0 and require Node 24 for the sidecar",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171485",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T03:30:15Z",
+      "merged_at": "2026-12-17T03:40:24Z"
+    },
+    {
+      "number": 171484,
+      "title": "fix(deps): patch filelock, Next.js and semver across active locks",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171484",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T03:28:48Z",
+      "merged_at": "2026-12-17T03:37:21Z"
+    },
+    {
+      "number": 171483,
+      "title": "fix(gateway): simplify backend migration CLI and reconcile Nous OAuth",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171483",
+      "author": "unsupportedpastels",
+      "state": "MERGED",
+      "created_at": "2026-12-17T03:27:39Z",
+      "merged_at": "2026-12-17T04:46:41Z"
+    },
+    {
+      "number": 171482,
+      "title": "chore(plugin-catalog): update hermes-genui to 0.4.1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171482",
+      "author": "sagarmainkar",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:20:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171480,
+      "title": "fix(dashboard): confine CSS asset names lexically before resolving (CodeQL #2678)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171480",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T03:18:20Z",
+      "merged_at": "2026-12-17T03:37:27Z"
+    },
+    {
+      "number": 171476,
+      "title": "fix(bedrock): install awscrt so aws login profiles can sign Bedrock calls",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171476",
+      "author": "ikob",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:14:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171474,
+      "title": "feat(desktop): show session status dot on Portal chat tabs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171474",
+      "author": "wilsonwussd",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:09:04Z",
+      "merged_at": null
+    },
+    {
+      "number": 171473,
+      "title": "fix(gateway): mark lifecycle pushes as system notifications across locales",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171473",
+      "author": "kyledh",
+      "state": "OPEN",
+      "created_at": "2026-12-17T03:08:46Z",
+      "merged_at": null
+    },
+    {
+      "number": 171471,
+      "title": "fix(kanban): validate dashboard upload directories against the stored task",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171471",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T02:59:40Z",
+      "merged_at": "2026-12-17T03:25:27Z"
+    },
+    {
+      "number": 171470,
+      "title": "fix(dashboard-auth): Google offline-access authorize params + optional self-hosted OIDC sign-in allowlist",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171470",
+      "author": "mr-pewpy",
+      "state": "OPEN",
+      "created_at": "2026-12-17T02:59:25Z",
+      "merged_at": null
+    },
+    {
+      "number": 171469,
+      "title": "fix(agent): classify Gemini and Vertex URLs by parsed hostname",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171469",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T02:57:54Z",
+      "merged_at": "2026-12-17T03:06:23Z"
+    },
+    {
+      "number": 171464,
+      "title": "fix(read_file): stop reporting changed file content as an unchanged re-read loop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171464",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T02:42:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171463,
+      "title": "Background PTY jobs that stop at a [y/N] prompt wake the agent instead of stalling (inspired by Muse Code)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171463",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T02:39:35Z",
+      "merged_at": null
+    },
+    {
+      "number": 171461,
+      "title": "chore(plugin-catalog): bump google to 1.1.1 (4ddf7c2c)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171461",
+      "author": "unsupportedpastels",
+      "state": "MERGED",
+      "created_at": "2026-12-17T02:30:08Z",
+      "merged_at": "2026-12-17T03:16:00Z"
+    },
+    {
+      "number": 171457,
+      "title": "feat(slack): configurable lifecycle reactions with ack/done/failed emoji",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171457",
+      "author": "scmalone",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T02:20:13Z",
+      "merged_at": null
+    },
+    {
+      "number": 171456,
+      "title": "chore(plugin-catalog): update while to 1.2.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171456",
+      "author": "while-sh",
+      "state": "OPEN",
+      "created_at": "2026-12-17T02:18:11Z",
+      "merged_at": null
+    },
+    {
+      "number": 171455,
+      "title": "fix(kanban): anchor worktree targets on the lexical repo when .worktrees is a symlink",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171455",
+      "author": "curiouscleo",
+      "state": "OPEN",
+      "created_at": "2026-12-17T02:15:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171453,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171453",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-17T02:11:05Z",
+      "merged_at": null
+    },
+    {
+      "number": 171452,
+      "title": "Desktop: keep profile deletes on This device when the primary connection is remote",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171452",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T02:10:10Z",
+      "merged_at": null
+    },
+    {
+      "number": 171447,
+      "title": "Show where model calls and tools ran in /usage",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171447",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:56:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171446,
+      "title": "fix(connectors): match status query across spaces, hyphens and underscores",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171446",
+      "author": "gershee",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:52:45Z",
+      "merged_at": null
+    },
+    {
+      "number": 171443,
+      "title": "feat(plugin-catalog): add 1688-sourcing plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171443",
+      "author": "hamzy-hams",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:47:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171441,
+      "title": "feat(plugin-catalog): add chat-wallpapers",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171441",
+      "author": "BobaFetch",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:39:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171440,
+      "title": "feat(doctor): mobile-connection readiness rows",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171440",
+      "author": "pengchaol",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:36:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171437,
+      "title": "fix(gateway): honor explicit /busy interrupt and fan out steers with active subagents",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171437",
+      "author": "DevvGwardo",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:27:45Z",
+      "merged_at": null
+    },
+    {
+      "number": 171436,
+      "title": "fix(skills): allow SKILL.md links to plain git tree directories",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171436",
+      "author": "DevvGwardo",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:27:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171435,
+      "title": "feat(cron): opt-in per-job jitter for scheduled runs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171435",
+      "author": "victor-kyriazakos",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:26:48Z",
+      "merged_at": null
+    },
+    {
+      "number": 171434,
+      "title": "fix(desktop): bind inline preview messages to the mounted frame",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171434",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T01:24:20Z",
+      "merged_at": "2026-12-17T01:47:26Z"
+    },
+    {
+      "number": 171432,
+      "title": "fix(desktop): keep the transcript following while a run's layout settles",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171432",
+      "author": "skankmoses",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:22:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171425,
+      "title": "fix(dashboard): refuse a dangling symlink write outside the files root (CodeQL #2561)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171425",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T01:17:44Z",
+      "merged_at": "2026-12-17T02:10:28Z"
+    },
+    {
+      "number": 171424,
+      "title": "Keep connector tests from hiding MCP tools in later reload tests",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171424",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:15:03Z",
+      "merged_at": null
+    },
+    {
+      "number": 171423,
+      "title": "fix(plugin-catalog): update accounts-limits to 5.2.0 for Desktop compatibility and private analytics",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171423",
+      "author": "Eltaweeel",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:08:27Z",
+      "merged_at": null
+    },
+    {
+      "number": 171422,
+      "title": "fix(desktop): resume streaming scroll after composer growth",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171422",
+      "author": "feiiiiii5",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:06:20Z",
+      "merged_at": null
+    },
+    {
+      "number": 171421,
+      "title": "Queue larger subagent batches without raising the concurrency limit",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171421",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T01:03:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171417,
+      "title": "fix(dashboard): omit launcher exceptions from backend migration responses",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171417",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:51:45Z",
+      "merged_at": "2026-12-17T01:47:35Z"
+    },
+    {
+      "number": 171416,
+      "title": "fix(webapp): keep resolver diagnostics out of relay refusals (CodeQL #2649)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171416",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:51:31Z",
+      "merged_at": "2026-12-17T01:47:53Z"
+    },
+    {
+      "number": 171415,
+      "title": "fix(sessions): check the pin flag before filtering session lineage",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171415",
+      "author": "helix4u",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:48:59Z",
+      "merged_at": null
+    },
+    {
+      "number": 171413,
+      "title": "fix(desktop): keep connection socket states prototype-free (CodeQL #2438)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171413",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:45:59Z",
+      "merged_at": "2026-12-17T01:47:58Z"
+    },
+    {
+      "number": 171412,
+      "title": "fix(webapp): keep exception details off the gateway OAuth callback page",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171412",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:44:21Z",
+      "merged_at": "2026-12-17T01:48:16Z"
+    },
+    {
+      "number": 171411,
+      "title": "fix(profiles): keep session store diagnostics out of API errors (CodeQL #2655)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171411",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:44:21Z",
+      "merged_at": "2026-12-17T01:48:01Z"
+    },
+    {
+      "number": 171410,
+      "title": "fix(desktop): key preview tab buckets by profile in a Map (CodeQL #2443)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171410",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:41:50Z",
+      "merged_at": "2026-12-17T01:48:21Z"
+    },
+    {
+      "number": 171409,
+      "title": "fix(compression): respect explicit threshold configs on sub-512K windows",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171409",
+      "author": "Jeffgithub0029",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:40:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171408,
+      "title": "fix(checkpoints): skip missing refs during size-cap pruning",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171408",
+      "author": "Jeffgithub0029",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:40:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171407,
+      "title": "fix(telegram): classify httpx.ProxyError as UNSENT",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171407",
+      "author": "Jeffgithub0029",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:40:44Z",
+      "merged_at": null
+    },
+    {
+      "number": 171406,
+      "title": "fix(desktop): keep unread marker buckets prototype-free (CodeQL #2444)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171406",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:38:34Z",
+      "merged_at": "2026-12-17T01:48:29Z"
+    },
+    {
+      "number": 171405,
+      "title": "fix(files): serve SSH profiles' attached files from this host",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171405",
+      "author": "zierocode",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:35:56Z",
+      "merged_at": null
+    },
+    {
+      "number": 171403,
+      "title": "plugin-catalog: add drexhunt",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171403",
+      "author": "chichengmessi",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:34:31Z",
+      "merged_at": null
+    },
+    {
+      "number": 171402,
+      "title": "fix(desktop): dispatch only registered realtime events (CodeQL #2452)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171402",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:32:38Z",
+      "merged_at": "2026-12-17T01:48:35Z"
+    },
+    {
+      "number": 171401,
+      "title": "fix: catch Python scope errors after file edits",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171401",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:30:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171400,
+      "title": "fix(desktop): log gateway dial scope and profile as data",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171400",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:26:17Z",
+      "merged_at": "2026-12-17T01:49:22Z"
+    },
+    {
+      "number": 171398,
+      "title": "fix(desktop): use a fixed format for profile descriptor warnings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171398",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:23:48Z",
+      "merged_at": "2026-12-17T01:49:26Z"
+    },
+    {
+      "number": 171397,
+      "title": "feat(plugin-catalog): add dither-rain",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171397",
+      "author": "themacbeth",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:22:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171396,
+      "title": "fix(desktop): log parked gateway scopes as data",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171396",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:21:55Z",
+      "merged_at": "2026-12-17T01:49:30Z"
+    },
+    {
+      "number": 171395,
+      "title": "fix(desktop): log gateway tab profile names as data",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171395",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:21:24Z",
+      "merged_at": "2026-12-17T01:49:33Z"
+    },
+    {
+      "number": 171394,
+      "title": "fix(desktop): use a fixed format for agent descriptor warnings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171394",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:19:09Z",
+      "merged_at": "2026-12-17T01:50:05Z"
+    },
+    {
+      "number": 171393,
+      "title": "Show which routine run came from your Run now click in Desktop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171393",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-17T00:14:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171392,
+      "title": "fix(ssl): omit provider URLs from the disabled TLS warning",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171392",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:14:40Z",
+      "merged_at": "2026-12-17T01:54:14Z"
+    },
+    {
+      "number": 171389,
+      "title": "fix(discord): omit credential previews from voice doctor",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171389",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:05:42Z",
+      "merged_at": "2026-12-17T00:27:53Z"
+    },
+    {
+      "number": 171388,
+      "title": "fix(gateway): omit rejected bot tokens from startup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171388",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:05:31Z",
+      "merged_at": "2026-12-17T00:27:44Z"
+    },
+    {
+      "number": 171387,
+      "title": "fix(agent): omit raw endpoints from withheld-key warnings (CodeQL #2520)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171387",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:05:29Z",
+      "merged_at": "2026-12-17T00:27:36Z"
+    },
+    {
+      "number": 171385,
+      "title": "fix(cli): omit saved API key previews from provider setup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171385",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-17T00:00:52Z",
+      "merged_at": "2026-12-17T00:28:14Z"
+    },
+    {
+      "number": 171384,
+      "title": "fix(model-metadata): omit URL and exception from probe credential lookup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171384",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:59:27Z",
+      "merged_at": "2026-12-17T01:46:51Z"
+    },
+    {
+      "number": 171383,
+      "title": "fix(cli): omit the endpoint URL from keyless probe logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171383",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:56:59Z",
+      "merged_at": "2026-12-17T00:27:06Z"
+    },
+    {
+      "number": 171382,
+      "title": "fix(model-metadata): keep probe URLs and exceptions out of live lookup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171382",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:56:40Z",
+      "merged_at": "2026-12-17T01:46:41Z"
+    },
+    {
+      "number": 171381,
+      "title": "fix(cli): omit the Bedrock API key prefix from setup output",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171381",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:56:35Z",
+      "merged_at": "2026-12-17T00:26:50Z"
+    },
+    {
+      "number": 171380,
+      "title": "fix(cli): omit saved API key previews from Azure Foundry setup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171380",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:56:12Z",
+      "merged_at": "2026-12-17T01:49:53Z"
+    },
+    {
+      "number": 171377,
+      "title": "fix(dashboard): check CSS bundle containment before is_file",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171377",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:53:16Z",
+      "merged_at": "2026-12-17T01:54:06Z"
+    },
+    {
+      "number": 171374,
+      "title": "fix(cli): omit endpoint details from custom pool lookup logs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171374",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:52:01Z",
+      "merged_at": "2026-12-17T00:26:11Z"
+    },
+    {
+      "number": 171371,
+      "title": "fix(cli): omit saved key previews from custom endpoint setup",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171371",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:49:55Z",
+      "merged_at": "2026-12-17T01:50:50Z"
+    },
+    {
+      "number": 171370,
+      "title": "fix(mcp): create refreshed token files privately (CodeQL #2541)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171370",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:47:01Z",
+      "merged_at": "2026-12-17T02:10:00Z"
+    },
+    {
+      "number": 171369,
+      "title": "fix(gateway): keep quiet chats responsive during delegation",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171369",
+      "author": "BearHuddleston",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:46:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171367,
+      "title": "fix(dashboard): check bundle containment before comparing index aliases",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171367",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:43:11Z",
+      "merged_at": "2026-12-17T00:01:12Z"
+    },
+    {
+      "number": 171366,
+      "title": "catalog: add reasoning-strip plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171366",
+      "author": "CastIronPlatypus",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:39:11Z",
+      "merged_at": null
+    },
+    {
+      "number": 171365,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171365",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T23:38:54Z",
+      "merged_at": null
+    },
+    {
+      "number": 171364,
+      "title": "Fix false clipping warnings and past-EOF continuations in read_file",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171364",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:36:06Z",
+      "merged_at": null
+    },
+    {
+      "number": 171363,
+      "title": "fix: update vulnerable semver dependency pins",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171363",
+      "author": "victortan-uk",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:28:45Z",
+      "merged_at": null
+    },
+    {
+      "number": 171361,
+      "title": "Adjust how Hermes writes without changing its personality",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171361",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:18:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171358,
+      "title": "fix(lsp): Windows code checks report errors from servers that encode the drive letter",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171358",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:15:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171357,
+      "title": "fix(tests): prompt-cache race tests wait for the race point instead of a 5 s wall clock",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171357",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:15:12Z",
+      "merged_at": "2026-12-17T04:55:18Z"
+    },
+    {
+      "number": 171354,
+      "title": "Import preferences from another assistant into one chosen agent in Desktop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171354",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:11:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171352,
+      "title": "fix(desktop): review pane stages and discards only the file you clicked",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171352",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:08:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171351,
+      "title": "fix(aux): refuse known-text-only auto routes for image-bearing task=mcp sampling calls",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171351",
+      "author": "ns10-studio",
+      "state": "OPEN",
+      "created_at": "2026-12-16T23:07:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171350,
+      "title": "fix(desktop): preserve backslashes in blueprint deep-link values",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171350",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:02:41Z",
+      "merged_at": "2026-12-17T02:10:04Z"
+    },
+    {
+      "number": 171347,
+      "title": "fix(desktop): escape backslashes in pasted Markdown link labels",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171347",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T23:00:01Z",
+      "merged_at": "2026-12-16T23:35:47Z"
+    },
+    {
+      "number": 171346,
+      "title": "fix(desktop): preserve backslashes in tcsh terminal drops",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171346",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T22:59:23Z",
+      "merged_at": "2026-12-16T23:39:41Z"
+    },
+    {
+      "number": 171344,
+      "title": "chore(deps): bump root semver 7.7.4 -> 7.8.6",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171344",
+      "author": "marciobianchi1",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T22:55:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171343,
+      "title": "fix(system-atlas): decode HTML entities in one pass",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171343",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T22:54:54Z",
+      "merged_at": "2026-12-16T23:37:32Z"
+    },
+    {
+      "number": 171341,
+      "title": "fix(profiles): reject trailing newline in profile ids (CodeQL #2648)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171341",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T22:51:10Z",
+      "merged_at": "2026-12-17T02:20:18Z"
+    },
+    {
+      "number": 171340,
+      "title": "fix(line): only fetch content for numeric message ids (CodeQL #2495)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171340",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T22:50:54Z",
+      "merged_at": "2026-12-16T23:36:42Z"
+    },
+    {
+      "number": 171339,
+      "title": "fix(bluebubbles): keep attachment guid inside the attachment endpoint (CodeQL #2494)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171339",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T22:50:19Z",
+      "merged_at": "2026-12-16T23:36:38Z"
+    },
+    {
+      "number": 171338,
+      "title": "fix(compression): remember when a file search returned only part of the results",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171338",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:49:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171337,
+      "title": "fix(kanban-dashboard): attribution audit log for DELETE route",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171337",
+      "author": "ns10-studio",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:47:25Z",
+      "merged_at": null
+    },
+    {
+      "number": 171335,
+      "title": "feat(plugin-catalog): add mode-switcher plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171335",
+      "author": "ZequnZ",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:42:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 171332,
+      "title": "fix(desktop): honor Model pricing toggle on usage-window plans and Settings model picker",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171332",
+      "author": "ghgoodreau",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:40:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171329,
+      "title": "fix(desktop): confirm guarded auxiliary model assignments",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171329",
+      "author": "canyrtcn",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:36:38Z",
+      "merged_at": null
+    },
+    {
+      "number": 171328,
+      "title": "fix(plugin-catalog): update LintLang to 0.10.0 for MCP output descriptions",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171328",
+      "author": "roli-lpci",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:36:20Z",
+      "merged_at": null
+    },
+    {
+      "number": 171327,
+      "title": "fix(matrix): page the model picker through the whole catalog",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171327",
+      "author": "schoedel-learn",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:35:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171325,
+      "title": "plugin-catalog: followup-chips 1.4.5",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171325",
+      "author": "nuonrg",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T22:28:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171324,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171324",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T22:28:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171323,
+      "title": "fix(gateway): walk the profile fallback chain for a policy session with no snapshot chain",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171323",
+      "author": "Nicolas-Formenton",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:27:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171320,
+      "title": "plugin-catalog: bump honcho to 1.3.2 (pin 1502534)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171320",
+      "author": "ajspig",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:25:18Z",
+      "merged_at": null
+    },
+    {
+      "number": 171317,
+      "title": "Desktop: trace a saved memory to the original chat and files read that turn",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171317",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:16:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171316,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171316",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T22:12:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171315,
+      "title": "fix(desktop): add reference-driven PBFDAF echo cancellation for open-speaker voice barge-in",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171315",
+      "author": "jokwa135",
+      "state": "OPEN",
+      "created_at": "2026-12-16T22:08:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171314,
+      "title": "test(windows): keep the launcher missing during the interrupted update recovery test",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171314",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-16T22:03:14Z",
+      "merged_at": "2026-12-16T22:19:30Z"
+    },
+    {
+      "number": 171313,
+      "title": "feat(chat): show live tool and subagent activity in Telegram and Desktop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171313",
+      "author": "BearHuddleston",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:59:46Z",
+      "merged_at": null
+    },
+    {
+      "number": 171311,
+      "title": "fix(computer-use): explain allow_unsigned_driver scope in the team-mismatch error",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171311",
+      "author": "jxt1009",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:56:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171310,
+      "title": "fix(file-sync): prevent sync-back O(N*M) stall, inline GC lock-hold, and unbounded pre-exec sync",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171310",
+      "author": "carlotestor",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:55:55Z",
+      "merged_at": null
+    },
+    {
+      "number": 171308,
+      "title": "fix(kanban): git helpers default stdin=DEVNULL, noninteractive env, real timeout tree-kill",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171308",
+      "author": "coreyjdbenson",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:52:28Z",
+      "merged_at": null
+    },
+    {
+      "number": 171305,
+      "title": "fix(bot_desktop): give the screen its own XDG_RUNTIME_DIR, and repair an orphaned portal mount on stop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171305",
+      "author": "sean-porras",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:48:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171302,
+      "title": "plugin-catalog: add argos-feed",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171302",
+      "author": "jrcruciani",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:48:00Z",
+      "merged_at": null
+    },
+    {
+      "number": 171301,
+      "title": "Show which saved memory a chat loaded and offer a fresh chat with the same agent",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171301",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:45:32Z",
+      "merged_at": null
+    },
+    {
+      "number": 171298,
+      "title": "fix(desktop): add prominent + New endpoint action and decouple Custom Endpoints edit mode from Provider ID",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171298",
+      "author": "ghgoodreau",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:42:24Z",
+      "merged_at": null
+    },
+    {
+      "number": 171296,
+      "title": "chore(deps): update Firecrawl SDK pins",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171296",
+      "author": "derminator",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:35:39Z",
+      "merged_at": null
+    },
+    {
+      "number": 171293,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171293",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T21:24:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171292,
+      "title": "test(agent): clear a leftover Stop before the next pooled test runs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171292",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:23:11Z",
+      "merged_at": null
+    },
+    {
+      "number": 171291,
+      "title": "docs(mobile): add Nous Research Discord link to FAQ Need help section",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171291",
+      "author": "pah0315",
+      "state": "MERGED",
+      "created_at": "2026-12-16T21:23:02Z",
+      "merged_at": "2026-12-16T21:41:06Z"
+    },
+    {
+      "number": 171288,
+      "title": "feat(plugin-catalog): add Ampost",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171288",
+      "author": "arturamlabs",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:20:28Z",
+      "merged_at": null
+    },
+    {
+      "number": 171287,
+      "title": "fix(webapp): New chat updates the address bar and survives reload without changing Desktop tabs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171287",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-16T21:16:43Z",
+      "merged_at": "2026-12-16T21:21:59Z"
+    },
+    {
+      "number": 171286,
+      "title": "fix: estimate dense JSON tool output context",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171286",
+      "author": "adityamourya-hub",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:15:45Z",
+      "merged_at": null
+    },
+    {
+      "number": 171285,
+      "title": "docs(remote-access): update Web access path and add --detach",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171285",
+      "author": "unsupportedpastels",
+      "state": "MERGED",
+      "created_at": "2026-12-16T21:13:15Z",
+      "merged_at": "2026-12-16T21:20:26Z"
+    },
+    {
+      "number": 171283,
+      "title": "plugin-catalog: re-pin hermes-cartographer to 2b78ec1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171283",
+      "author": "nnazinwaogu",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:09:47Z",
+      "merged_at": null
+    },
+    {
+      "number": 171282,
+      "title": "plugin-catalog: bump vibe-cli to 0.5.3",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171282",
+      "author": "KlementXV",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:08:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171279,
+      "title": "fix(vision): send the caller's question verbatim to the aux vision model",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171279",
+      "author": "jacksoel",
+      "state": "OPEN",
+      "created_at": "2026-12-16T21:02:22Z",
+      "merged_at": null
+    },
+    {
+      "number": 171278,
+      "title": "fix(skills): only request connector guides for accounts with access",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171278",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-16T21:01:40Z",
+      "merged_at": "2026-12-16T21:08:45Z"
+    },
+    {
+      "number": 171277,
+      "title": "fix(desktop): preserve trailing punctuation in generated file and folder references",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171277",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:59:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 171276,
+      "title": "fix(cron): keep a run a person resumed writable in the desktop (#131433)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171276",
+      "author": "ervza",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:56:40Z",
+      "merged_at": null
+    },
+    {
+      "number": 171274,
+      "title": "test(gateway): accept after_prepare in the setup-stop admission double",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171274",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T20:46:57Z",
+      "merged_at": "2026-12-16T20:53:24Z"
+    },
+    {
+      "number": 171273,
+      "title": "chore(catalog): bump hermes-stage to 0.99.11",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171273",
+      "author": "davidpgil",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T20:45:26Z",
+      "merged_at": null
+    },
+    {
+      "number": 171271,
+      "title": "feat(plugin-catalog): add HermUI Base, Clay, Flint and Graphite",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171271",
+      "author": "plnsi",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:39:36Z",
+      "merged_at": null
+    },
+    {
+      "number": 171270,
+      "title": "feat: acknowledge incoming owner Slack messages with a configurable emoji reaction before responding",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171270",
+      "author": "warezio-welico",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T20:39:04Z",
+      "merged_at": null
+    },
+    {
+      "number": 171268,
+      "title": "fix(redact): never scrub non-secret card fields or 1-2 char vault values",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171268",
+      "author": "danyim",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:38:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171265,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171265",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T20:33:56Z",
+      "merged_at": null
+    },
+    {
+      "number": 171264,
+      "title": "feat(catalog): add G2 Bridge for Even Realities Custom Agent",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171264",
+      "author": "dandacompany",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:33:08Z",
+      "merged_at": null
+    },
+    {
+      "number": 171263,
+      "title": "fix(agent): keep streamed text on terminal message-only chunks",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171263",
+      "author": "luckey8031",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:33:03Z",
+      "merged_at": null
+    },
+    {
+      "number": 171262,
+      "title": "docs(plugins): document platform MessageEvent fields",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171262",
+      "author": "luckey8031",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:29:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171261,
+      "title": "fix(error-classifier): route 413s by what they cap and catch hosted 400 byte caps",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171261",
+      "author": "kshitijk4poor",
+      "state": "MERGED",
+      "created_at": "2026-12-16T20:28:31Z",
+      "merged_at": "2026-12-17T06:02:42Z"
+    },
+    {
+      "number": 171260,
+      "title": "fix(bots/desktop): identify the sandbox launcher by pid+birth before killing or publishing",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171260",
+      "author": "katiequakie",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:28:12Z",
+      "merged_at": null
+    },
+    {
+      "number": 171259,
+      "title": "plugin-catalog: add Media Studio (community tier)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171259",
+      "author": "themacbeth",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:25:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171257,
+      "title": "feat(plugin-catalog): add swarm-board 1.0.0-beta.1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171257",
+      "author": "bwoliveira",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:23:18Z",
+      "merged_at": null
+    },
+    {
+      "number": 171256,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171256",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T20:22:15Z",
+      "merged_at": null
+    },
+    {
+      "number": 171255,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171255",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T20:19:08Z",
+      "merged_at": null
+    },
+    {
+      "number": 171254,
+      "title": "perf(cli): split kanban parser constants and lazy-build single subcommand parser",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171254",
+      "author": "kshitijk4poor",
+      "state": "MERGED",
+      "created_at": "2026-12-16T20:16:58Z",
+      "merged_at": "2026-12-17T05:59:55Z"
+    },
+    {
+      "number": 171253,
+      "title": "fix(desktop): retry machine version lookup on reconnect",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171253",
+      "author": "piyushh62",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:16:54Z",
+      "merged_at": null
+    },
+    {
+      "number": 171252,
+      "title": "fix(web/firecrawl): handle self-hosted metadata.proxyUsed='none'",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171252",
+      "author": "luckey8031",
+      "state": "OPEN",
+      "created_at": "2026-12-16T20:11:30Z",
+      "merged_at": null
+    },
+    {
+      "number": 171251,
+      "title": "fix(webapp): keep uploads on the gateway where they started",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171251",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T20:06:10Z",
+      "merged_at": "2026-12-16T20:31:43Z"
+    },
+    {
+      "number": 171245,
+      "title": "chore(plugin-catalog): bump hermes-telegram-stickers to 2.1.2",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171245",
+      "author": "MichaelZelbel",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:57:17Z",
+      "merged_at": null
+    },
+    {
+      "number": 171244,
+      "title": "fix(dashboard): SSH saves check the resolved destination like reads and local saves",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171244",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T19:56:49Z",
+      "merged_at": "2026-12-16T21:18:50Z"
+    },
+    {
+      "number": 171239,
+      "title": "feat(whatsapp): react to a message through the bridge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171239",
+      "author": "Yaakovyitzchak1231",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:46:02Z",
+      "merged_at": null
+    },
+    {
+      "number": 171236,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171236",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T19:41:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171235,
+      "title": "Hermes Live Cards: live, tappable cards in the Hermes app, Desktop and Telegram",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171235",
+      "author": "PatrickJDoyle",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:38:36Z",
+      "merged_at": null
+    },
+    {
+      "number": 171234,
+      "title": "fix(agent): drop reasoning_content deltas when reasoning_effort is no…",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171234",
+      "author": "akshj17",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:37:49Z",
+      "merged_at": null
+    },
+    {
+      "number": 171233,
+      "title": "fix(redact): mask MySQL/MariaDB -p and sshpass -p CLI passwords (#171…",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171233",
+      "author": "akshj17",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:37:03Z",
+      "merged_at": null
+    },
+    {
+      "number": 171231,
+      "title": "feat(memory): make external prefetch timeout configurable via memory.prefetch_timeout_s",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171231",
+      "author": "luckey8031",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:30:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171230,
+      "title": "plugin-catalog: bump hermes-lang-sv to 1.1.0 (Hermes 1.0.5 + Redesign shell)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171230",
+      "author": "0xNorin",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:27:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171226,
+      "title": "chore(plugin-catalog): update Otari to 0.2.0 for model picker filtering",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171226",
+      "author": "jigjigjig",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:20:13Z",
+      "merged_at": null
+    },
+    {
+      "number": 171225,
+      "title": "fix(agent): allow fallback when stream emits error text before ProviderStreamError",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171225",
+      "author": "luckey8031",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:19:53Z",
+      "merged_at": null
+    },
+    {
+      "number": 171224,
+      "title": "plugin-catalog: bump aether to 0.3.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171224",
+      "author": "abundantbeing",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:19:06Z",
+      "merged_at": null
+    },
+    {
+      "number": 171223,
+      "title": "fix(gateway): keep push connected in relay mode and preserve restart status",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171223",
+      "author": "unsupportedpastels",
+      "state": "MERGED",
+      "created_at": "2026-12-16T19:15:47Z",
+      "merged_at": "2026-12-16T19:45:55Z"
+    },
+    {
+      "number": 171222,
+      "title": "Docs no longer send mobile users looking for a Device Access screen the 1.0 apps don't have",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171222",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T19:09:57Z",
+      "merged_at": null
+    },
+    {
+      "number": 171220,
+      "title": "fix(child-env): ACP, codex app-server and a dashboard chat start with the served profile's keys",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171220",
+      "author": "kshitijk4poor",
+      "state": "MERGED",
+      "created_at": "2026-12-16T19:04:14Z",
+      "merged_at": "2026-12-16T20:06:48Z"
+    },
+    {
+      "number": 171215,
+      "title": "fix(desktop): keep archived sessions out of held project snapshots",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171215",
+      "author": "nvckjackson",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:48:32Z",
+      "merged_at": null
+    },
+    {
+      "number": 171213,
+      "title": "fix(memory): keep newer skill and memory edits during background review",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171213",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:44:52Z",
+      "merged_at": null
+    },
+    {
+      "number": 171211,
+      "title": "fix(compaction): keep delegated goals through local and native replay",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171211",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:44:10Z",
+      "merged_at": "2026-12-16T21:21:33Z"
+    },
+    {
+      "number": 171210,
+      "title": "fix(cron): align queued media waits, manual run summaries and reconnect replies",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171210",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:43:58Z",
+      "merged_at": "2026-12-16T21:21:20Z"
+    },
+    {
+      "number": 171209,
+      "title": "fix(desktop): show confirmed runtime while session history loads",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171209",
+      "author": "RicLumen",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:43:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171207,
+      "title": "fix(plugin-catalog): update hermes-honcho-plugin to 6b0a43a",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171207",
+      "author": "outpoints",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:41:48Z",
+      "merged_at": null
+    },
+    {
+      "number": 171204,
+      "title": "fix(gateway): keep Docker attachments readable across sandbox reclaim",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171204",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:40:05Z",
+      "merged_at": "2026-12-16T20:10:50Z"
+    },
+    {
+      "number": 171203,
+      "title": "fix(compression): exclude suspend from loopback summary budgets",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171203",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:39:24Z",
+      "merged_at": "2026-12-16T21:21:11Z"
+    },
+    {
+      "number": 171201,
+      "title": "fix(voice): honor GPT-Live 1.1 voices and persona on ChatGPT sign-in",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171201",
+      "author": "ETHAN0430",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:38:33Z",
+      "merged_at": null
+    },
+    {
+      "number": 171200,
+      "title": "fix(desktop): persist dismissal of retained todo lists",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171200",
+      "author": "adrteh",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:37:36Z",
+      "merged_at": null
+    },
+    {
+      "number": 171198,
+      "title": "fix(gateway): keep underscore suffixes in MEDIA filenames",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171198",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:33:57Z",
+      "merged_at": "2026-12-16T20:49:09Z"
+    },
+    {
+      "number": 171197,
+      "title": "fix(gateway): attribute local cron reports in chat history",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171197",
+      "author": "rawpixel-vincent",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:33:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171194,
+      "title": "fix(gateway): match handoff group and thread keys to session store policy",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171194",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:25:02Z",
+      "merged_at": "2026-12-16T19:34:06Z"
+    },
+    {
+      "number": 171193,
+      "title": "fix(gateway): bound Photon voice backlog and honor Telegram Bot API mounts",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171193",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:25:01Z",
+      "merged_at": "2026-12-16T20:10:56Z"
+    },
+    {
+      "number": 171192,
+      "title": "fix(desktop): keep pending refreshes from replacing a newer saved gateway sign-in",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171192",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:18:19Z",
+      "merged_at": "2026-12-16T19:34:12Z"
+    },
+    {
+      "number": 171191,
+      "title": "docs(mobile): add public FAQ section to Hermes Mobile guide",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171191",
+      "author": "pah0315",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:17:08Z",
+      "merged_at": "2026-12-16T20:52:04Z"
+    },
+    {
+      "number": 171190,
+      "title": "fix(desktop): preserve saved gateways across import retries, Apply and late Webapp reads",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171190",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:14:17Z",
+      "merged_at": "2026-12-16T19:37:50Z"
+    },
+    {
+      "number": 171189,
+      "title": "fix(machines): isolate delegated SSH shell state and working directories",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171189",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:14:12Z",
+      "merged_at": "2026-12-16T21:21:01Z"
+    },
+    {
+      "number": 171188,
+      "title": "fix(terminal): give Windows commands a closed-pipe stdin and kill the whole tree",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171188",
+      "author": "dgehriger",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:11:26Z",
+      "merged_at": null
+    },
+    {
+      "number": 171186,
+      "title": "fix(desktop): forget default profile routes to gateways no longer saved",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171186",
+      "author": "HorusElohim",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:08:25Z",
+      "merged_at": null
+    },
+    {
+      "number": 171184,
+      "title": "fix(ci): handle missing GitLab catalog projects and retire stale delisting PRs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171184",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:05:27Z",
+      "merged_at": "2026-12-16T20:11:03Z"
+    },
+    {
+      "number": 171181,
+      "title": "fix(kanban): resolve per-profile dispatch caps when entry points omit them",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171181",
+      "author": "BuboTheWise",
+      "state": "OPEN",
+      "created_at": "2026-12-16T18:03:27Z",
+      "merged_at": null
+    },
+    {
+      "number": 171180,
+      "title": "fix(config): preserve an explicit Local Browser pick on first profile save",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171180",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:03:21Z",
+      "merged_at": "2026-12-16T19:34:27Z"
+    },
+    {
+      "number": 171179,
+      "title": "fix(secrets): expand managed dotenv references against satellite sources",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171179",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T18:00:11Z",
+      "merged_at": "2026-12-16T19:34:32Z"
+    },
+    {
+      "number": 171178,
+      "title": "fix(gateway): a continued Inbox row previews its thread reply",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171178",
+      "author": "tedcarnahan",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:56:10Z",
+      "merged_at": null
+    },
+    {
+      "number": 171176,
+      "title": "fix(delegate): align automatic continues with session and batch state",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171176",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:55:48Z",
+      "merged_at": "2026-12-16T20:11:54Z"
+    },
+    {
+      "number": 171175,
+      "title": "fix(gateway): keep inherited launch secrets while a branch commits",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171175",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:51:44Z",
+      "merged_at": "2026-12-16T18:12:54Z"
+    },
+    {
+      "number": 171174,
+      "title": "fix(local-runtime): refit idle prompt caches when Windows commit room changes",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171174",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:48:45Z",
+      "merged_at": "2026-12-16T18:12:44Z"
+    },
+    {
+      "number": 171172,
+      "title": "fix(gateway): deliver approval timeouts and honor Deny-only text prompts",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171172",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:44:36Z",
+      "merged_at": "2026-12-16T18:09:24Z"
+    },
+    {
+      "number": 171170,
+      "title": "plugin-catalog: followup-chips 1.4.4",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171170",
+      "author": "nuonrg",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T17:44:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171169,
+      "title": "plugin-catalog: bump heartbeat2 to v0.6.5",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171169",
+      "author": "100yenadmin",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:39:43Z",
+      "merged_at": null
+    },
+    {
+      "number": 171168,
+      "title": "fix(gateway): preserve cancelled reset input and keep setup stalls from blocking admission",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171168",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:39:39Z",
+      "merged_at": "2026-12-16T19:34:42Z"
+    },
+    {
+      "number": 171165,
+      "title": "catalog: add ege2 (community, tools)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171165",
+      "author": "fj906880l-web",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:37:36Z",
+      "merged_at": null
+    },
+    {
+      "number": 171163,
+      "title": "feat(plugin-catalog): add destructive-gate",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171163",
+      "author": "ohtokaah-sys",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:31:50Z",
+      "merged_at": null
+    },
+    {
+      "number": 171162,
+      "title": "chore(plugin-catalog): bump amd-tokenlab-provider to 1.0.1",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171162",
+      "author": "matrived",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:31:12Z",
+      "merged_at": null
+    },
+    {
+      "number": 171159,
+      "title": "fix(gateway): recheck live relay work and fence deferred admissions on stop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171159",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:21:00Z",
+      "merged_at": "2026-12-16T20:11:29Z"
+    },
+    {
+      "number": 171158,
+      "title": "feat(cli): enable immediate and inline /yolo shortcuts",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171158",
+      "author": "yapperyap",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:18:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171157,
+      "title": "feat(update): let hermes update follow a configured Git repository and branch",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171157",
+      "author": "yapperyap",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:18:17Z",
+      "merged_at": null
+    },
+    {
+      "number": 171156,
+      "title": "perf(cli): cache argparse translations and defer handler-only imports",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171156",
+      "author": "yapperyap",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:18:13Z",
+      "merged_at": null
+    },
+    {
+      "number": 171155,
+      "title": "fix(gateway): preserve long replies on Discord caption-only uploads and cap commentary",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171155",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:14:58Z",
+      "merged_at": "2026-12-16T20:11:46Z"
+    },
+    {
+      "number": 171154,
+      "title": "fmt(js): `pnpm run fix` auto-fix",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171154",
+      "author": "hermes-seaeye",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T17:14:57Z",
+      "merged_at": null
+    },
+    {
+      "number": 171153,
+      "title": "fix(tui): keep rewind input ordered through paste and attachment restore",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171153",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:14:37Z",
+      "merged_at": "2026-12-16T19:34:55Z"
+    },
+    {
+      "number": 171152,
+      "title": "fix(telegram): recover overflow replies, route listed topics and preserve typed answers and stop boundaries",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171152",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:14:04Z",
+      "merged_at": "2026-12-16T17:52:23Z"
+    },
+    {
+      "number": 171151,
+      "title": "chore(catalog): bump openloft-memory to 0.2.0 (pin bf1637c)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171151",
+      "author": "blok-hamster",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:13:32Z",
+      "merged_at": null
+    },
+    {
+      "number": 171148,
+      "title": "Preview webhook filters against sample events before saving in Desktop",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171148",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:11:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171146,
+      "title": "fix(checkpoints): preserve kept turns and keep undo off the RPC reader",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171146",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:09:47Z",
+      "merged_at": "2026-12-16T21:20:51Z"
+    },
+    {
+      "number": 171145,
+      "title": "feat(plugin-catalog): update signado to 1.0.5",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171145",
+      "author": "19Ash82",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:09:07Z",
+      "merged_at": null
+    },
+    {
+      "number": 171144,
+      "title": "fix(oauth): show sign-in recovery for expired OAuth model picks",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171144",
+      "author": "unsupportedpastels",
+      "state": "MERGED",
+      "created_at": "2026-12-16T17:08:42Z",
+      "merged_at": "2026-12-16T22:10:34Z"
+    },
+    {
+      "number": 171142,
+      "title": "feat(desktop): /pet ask — the pet answers about the conversation in its speech bubble",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171142",
+      "author": "Walter0456",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T17:05:09Z",
+      "merged_at": null
+    },
+    {
+      "number": 171141,
+      "title": "Find and correct remembered details in Desktop memory settings",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171141",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:04:49Z",
+      "merged_at": null
+    },
+    {
+      "number": 171140,
+      "title": "feat(gateway): join a Discord voice channel by name",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171140",
+      "author": "slowaxe",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:04:43Z",
+      "merged_at": null
+    },
+    {
+      "number": 171139,
+      "title": "fix(install): give up on stalled uv downloads so the mirror fallback runs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171139",
+      "author": "SAURABH-sys-png",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:02:45Z",
+      "merged_at": null
+    },
+    {
+      "number": 171138,
+      "title": "feat(catalog): add todbites",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171138",
+      "author": "ishank26",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:02:28Z",
+      "merged_at": null
+    },
+    {
+      "number": 171136,
+      "title": "fix(webapp): protect saved gateways and wait for the current OAuth sign-in",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171136",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T16:58:01Z",
+      "merged_at": "2026-12-16T19:31:38Z"
+    },
+    {
+      "number": 171135,
+      "title": "Keep speech tests independent of model state and import order in pooled runs",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171135",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:56:23Z",
+      "merged_at": null
+    },
+    {
+      "number": 171134,
+      "title": "docs(guides): add Railway deployment guide for the official image",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171134",
+      "author": "praveen-ks-2001",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:51:34Z",
+      "merged_at": null
+    },
+    {
+      "number": 171132,
+      "title": "fix(desktop): finish connector refresh after sign-in and defer late offers",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171132",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T16:49:46Z",
+      "merged_at": "2026-12-16T19:35:02Z"
+    },
+    {
+      "number": 171130,
+      "title": "fix(ssh): keep independent gateway stores from replacing each other’s remote serve",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171130",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T16:46:01Z",
+      "merged_at": "2026-12-16T17:05:21Z"
+    },
+    {
+      "number": 171129,
+      "title": "fix(execute_code): show the model the configured timeout and call limit",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171129",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:43:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171128,
+      "title": "fix(terminal): cap foreground commands and process waits by the remaining run budget",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171128",
+      "author": "wildchaser1703",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:42:29Z",
+      "merged_at": null
+    },
+    {
+      "number": 171127,
+      "title": "fix(plugins): keep abandoned hosted loads from registering on reload",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171127",
+      "author": "c2h5oh",
+      "state": "MERGED",
+      "created_at": "2026-12-16T16:42:26Z",
+      "merged_at": "2026-12-16T17:05:13Z"
+    },
+    {
+      "number": 171126,
+      "title": "fix(sessions): show merged assistant notices once across transcript pages and timeline jumps",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171126",
+      "author": "xytxg",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:42:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171125,
+      "title": "chore(plugin-catalog): bump deapi-provider to v1.1.0 (pin 7f5649d)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171125",
+      "author": "dawidope",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:40:06Z",
+      "merged_at": null
+    },
+    {
+      "number": 171124,
+      "title": "feat(plugin-catalog): add opensouk-search",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171124",
+      "author": "lajosdeme",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:38:09Z",
+      "merged_at": null
+    },
+    {
+      "number": 171122,
+      "title": "feat(plugin-catalog): replace fedora-intelligence with system-details",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171122",
+      "author": "x0mh0x",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:31:37Z",
+      "merged_at": null
+    },
+    {
+      "number": 171121,
+      "title": "feat(plugin-catalog): add toffu plugin",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171121",
+      "author": "orarbel",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:31:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 171119,
+      "title": "Add ai-usage-strip to the plugin catalog",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171119",
+      "author": "Nicolas-Formenton",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:26:53Z",
+      "merged_at": null
+    },
+    {
+      "number": 171118,
+      "title": "plugin-catalog: followup-chips 1.4.3",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171118",
+      "author": "nuonrg",
+      "state": "CLOSED",
+      "created_at": "2026-12-16T16:24:19Z",
+      "merged_at": null
+    },
+    {
+      "number": 171114,
+      "title": "fix(execute_code): tell the agent when the tool limit left a batch incomplete",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171114",
+      "author": "teknium1",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:13:14Z",
+      "merged_at": null
+    },
+    {
+      "number": 171113,
+      "title": "feat(plugin-catalog): bump hermes-team-radar to 0.4.0",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171113",
+      "author": "pricioricardo",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:08:06Z",
+      "merged_at": null
+    },
+    {
+      "number": 171112,
+      "title": "fix(gateway,secrets,mcp): kanban review-wake naming, dbus bus leak in op calls, MCP first-connect reprovision",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171112",
+      "author": "Mark-Main-Agent",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:05:01Z",
+      "merged_at": null
+    },
+    {
+      "number": 171111,
+      "title": "Desktop explains a reloaded window or an abnormal last quit, with logs and help",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171111",
+      "author": "teknium1",
+      "state": "MERGED",
+      "created_at": "2026-12-16T16:03:35Z",
+      "merged_at": "2026-12-16T17:11:12Z"
+    },
+    {
+      "number": 171110,
+      "title": "Add Mailbox plugin to catalog",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/171110",
+      "author": "x0mh0x",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:02:43Z",
+      "merged_at": null
+    }
+  ],
+  "closed_issues": [
+    {
+      "number": 121880,
+      "title": "[Bug]: bound_model_input_without_hygiene can slice on an assistant tool_call, causing Gemini HTTP 400 INVALID_ARGUMENT",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/121880",
+      "closed_at": "2026-12-17T09:13:33Z",
+      "author": "Skalas",
+      "fix_prs": [
+        121889,
+        171591
+      ]
+    },
+    {
+      "number": 167404,
+      "title": "[Bug]: Desktop `session.create` refused with \"a resumed request_id must carry the same frozen request\" — send hard-fails, error names no divergent field",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/167404",
+      "closed_at": "2026-12-17T08:48:16Z",
+      "author": "YANGRUHAI",
+      "fix_prs": [
+        171572
+      ]
+    },
+    {
+      "number": 164194,
+      "title": "[Bug]: Desktop — workspace pill names the folder after a project that only has a *filed session* there",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/164194",
+      "closed_at": "2026-12-17T08:45:46Z",
+      "author": "Heybinshao",
+      "fix_prs": [
+        171578
+      ]
+    },
+    {
+      "number": 163323,
+      "title": "Prompt cache clock: subprocess-transport routes (DirectSDK `process://`) are classified as OpenAI spec and as a local endpoint, so the cache never gets an expiry estimate",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/163323",
+      "closed_at": "2026-12-17T08:38:06Z",
+      "author": "Zodiacus",
+      "fix_prs": []
+    },
+    {
+      "number": 156607,
+      "title": "App/serve resume of an existing messaging session fires on_session_reset with only session_id (looks like /new to plugins)",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/156607",
+      "closed_at": "2026-12-17T08:35:50Z",
+      "author": "100yenadmin",
+      "fix_prs": [
+        171575
+      ]
+    },
+    {
+      "number": 171477,
+      "title": "[Bug]: Relay/inference lane (provider=custom) model transport ignores HTTPS_PROXY and bypasses proxy-based tools — #12010's proxy-aware routing does not cover it",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/171477",
+      "closed_at": "2026-12-17T04:08:22Z",
+      "author": "mlepthebug",
+      "fix_prs": []
+    },
+    {
+      "number": 170949,
+      "title": "delete",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/170949",
+      "closed_at": "2026-12-17T03:19:52Z",
+      "author": "chrislawso",
+      "fix_prs": []
+    },
+    {
+      "number": 171376,
+      "title": "[Bug]: browser-use (Browser Use CLI) not available to cron-triggered agent sessions, only interactive CLI sessions",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/171376",
+      "closed_at": "2026-12-17T00:16:37Z",
+      "author": "giacotronic",
+      "fix_prs": []
+    },
+    {
+      "number": 170943,
+      "title": "Canary release canary.20261216T133113Z-v1.0.5 is red (5 jobs)",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/170943",
+      "closed_at": "2026-12-17T00:05:40Z",
+      "author": "github-actions",
+      "fix_prs": []
+    },
+    {
+      "number": 171362,
+      "title": "[Feature]: Android app: mic button silently uses the chained voice path even when host voice_chat_mode is gemini-live",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/171362",
+      "closed_at": "2026-12-16T23:32:19Z",
+      "author": "kosmo888",
+      "fix_prs": []
+    },
+    {
+      "number": 167089,
+      "title": "[Bug]: Gateway hygiene compaction never moves the desktop compression counter (no usage frame, no indicator)",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/167089",
+      "closed_at": "2026-12-16T23:20:36Z",
+      "author": "HyTacker20",
+      "fix_prs": []
+    },
+    {
+      "number": 171322,
+      "title": "[Feature]: Hermes Mobile UX feedback — share targets, Chinese UI, quote-reply, memory editing, Bot Screen scroll, feature parity",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/171322",
+      "closed_at": "2026-12-16T22:47:53Z",
+      "author": "kosmo888",
+      "fix_prs": []
+    },
+    {
+      "number": 167389,
+      "title": "[Bug]: Webapp (Android Chrome): tapping Send does nothing while the soft keyboard is open",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/167389",
+      "closed_at": "2026-12-16T21:02:31Z",
+      "author": "LynxXIII",
+      "fix_prs": []
+    },
+    {
+      "number": 163796,
+      "title": "[Feature]: Desktop — Undo for archiving a chat (Undo button on the toast and ⌘Z)",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/163796",
+      "closed_at": "2026-12-16T20:07:19Z",
+      "author": "clientamp",
+      "fix_prs": [
+        167896
+      ]
+    },
+    {
+      "number": 166424,
+      "title": "[Bug]: Desktop v1.0.0 — sidebar \"New chat\" replaces the first/main tab instead of stacking a new tab (Advanced mode)",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/166424",
+      "closed_at": "2026-12-16T20:07:08Z",
+      "author": "Repromptinator",
+      "fix_prs": [
+        166632,
+        170545
+      ]
+    }
+  ]
+}
